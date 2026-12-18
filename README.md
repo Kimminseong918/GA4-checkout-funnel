@@ -5,7 +5,7 @@
 
 `BigQuery SQL` `Python (statsmodels)` `Tableau` · 개인 프로젝트 · 2026.11~12
 
-- 대시보드: [Tableau Public](https://public.tableau.com/views/GA4-checkout-funnel/1_dash_Revenue) (대시보드의 "방문" = 이 문서의 "세션")
+- 대시보드: [Tableau Public](https://public.tableau.com/views/GA4-checkout-funnel/1_dash_Revenue)
 
 ---
 
