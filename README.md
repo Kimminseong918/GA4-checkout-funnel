@@ -96,7 +96,7 @@ docs/
   hypotheses.md            가설별 근거·판정 기준·결과·행동 계획
   data_quality_checks.md   정합성 체크표 19개 항목
   design_notes.md          분석 결정과 근거, 해석 재검토 과정
-  experiment_plan.md       A/B 테스트 실험 계획서 (Word: experiment_plan.docx)
+  experiment_plan.md       A/B 테스트 실험 계획서
 images/                    README 그래프
 ```
 
