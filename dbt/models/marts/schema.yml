@@ -1,0 +1,32 @@
+version: 2
+
+models:
+  - name: fct_sessions
+    description: "세션 1행 분석용 마트. 세션 = user_pseudo_id + ga_session_id, 기간은 세션 시작일 기준"
+    columns:
+      - name: session_key
+        description: "사용자 ID + 세션 ID (세션 ID는 방문 시작 시각이라 다른 사용자와 겹칠 수 있어 함께 사용)"
+        data_tests:
+          - unique
+          - not_null
+      - name: session_date
+        description: "세션 시작일 (기간 배정 기준)"
+        data_tests:
+          - not_null
+      - name: device
+        description: "기기 (desktop / mobile / tablet)"
+        data_tests:
+          - not_null
+      - name: country
+        description: "국가. 결측은 NULL이 아닌 '(not set)'으로 기록 (2,882세션, 0.80%), 결론에 영향 없음을 확인 후 유지"
+        data_tests:
+          - not_null
+      - name: revenue
+        description: "세션 매출 (주문 단위 중복 제거 후 합계), 구매 없는 세션은 NULL"
+      - name: period
+        description: "pre(11/1~11/22) / season(11/23~12/18) / holiday(12/19~1/4) / off(1/5~1/31)"
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['pre', 'season', 'holiday', 'off']
