@@ -3,9 +3,10 @@
 > 2020년 연말 성수기 신규 방문자의 결제 시작 세션 중 57.7%가 결제 정보 입력 전에 종료
 > 결제 화면에서 처음 보이는 최종 금액·도착 예정일을 장바구니에서 미리 보여주는 개선안 제안, 효과 검증용 A/B 테스트 설계
 
-`BigQuery SQL` `Python (statsmodels)` `Tableau` · 개인 프로젝트 · 2026.11~12
+`BigQuery SQL` `dbt-core` `Python (statsmodels)` `Tableau` · 개인 프로젝트 · 2026.11~12
 
 - 대시보드: [Tableau Public](https://public.tableau.com/views/GA4-checkout-funnel/1_dash_Revenue) (대시보드의 "방문" = 이 문서의 "세션")
+- 대시보드 원천: dbt 마트 `dash_daily`, `dash_contribution`에서 내보낸 CSV (`data/`)
 
 ---
 
@@ -21,8 +22,8 @@
 | 구분 | 내용 |
 |---|---|
 | 데이터 | GA4 이커머스 공개 샘플(구글 굿즈 스토어), 2020-11-01 ~ 2021-01-31, 이벤트 4,295,584건 → 세션 360,129개 (사용자 270,154명) |
-| 기술 | BigQuery SQL, Python statsmodels, Tableau |
-| 역량 | 요청의 분석 질문화, 지표 정의와 정합성 검증, KPI 트리·퍼널 분해, 통계 검정, A/B 테스트 설계, 해석 재검토 |
+| 기술 | BigQuery SQL, dbt-core(데이터 마트·품질 테스트·문서화), Python statsmodels, Tableau |
+| 역량 | 요청의 분석 질문화, 지표 정의와 정합성 검증, 데이터 마트 설계와 품질 테스트 자동화, KPI 트리·퍼널 분해, 통계 검정, A/B 테스트 설계, 해석 재검토 |
 
 ## 3. 분석 결과
 
@@ -54,11 +55,12 @@
 
 | 단계 | 내용 | 문서·코드 |
 |---|---|---|
-| 1. 도구 선정 | BigQuery SQL·Python·Tableau 선정, KPI 트리·퍼널·세그먼트 비교 사용 (RFM·코호트는 3개월·쿠키 기준이라 제외), 이벤트 로그의 세션 1행 테이블 구조화 | [overview §1](docs/project_overview.md#1-도구-선정), sql/11 |
+| 1. 도구 선정 | BigQuery SQL·Python·Tableau 선정, KPI 트리·퍼널·세그먼트 비교 사용 (RFM·코호트는 3개월·쿠키 기준이라 제외), 이벤트 로그의 세션 1행 테이블 구조화 | [overview §1](docs/project_overview.md#1-도구-선정), dbt `fct_sessions` |
 | 2. 주제 및 가설 | 문제 정의 → 가설 설정(본 가설 6개, 하위 가설 2개, 맞을 때·틀릴 때 행동 포함) → 지표·판정 기준 정의 → 분석 방법 → 기간 정의 | [overview §2](docs/project_overview.md#2-주제-및-가설-선정), [hypotheses](docs/hypotheses.md) |
-| 3. 데이터 수집 | 중복·결측·기록 누락·이상치 19개 항목 점검 (장바구니 기록 공백 발견 포함) | [data_quality_checks](docs/data_quality_checks.md), sql/0x·2x |
+| 3. 데이터 수집 | 중복·결측·기록 누락·이상치 19개 항목 점검 (장바구니 기록 공백 발견 포함), 반복 확인이 필요한 규칙은 dbt 테스트로 자동화 | [data_quality_checks](docs/data_quality_checks.md), sql/0x·2x, `dbt/tests` |
 | 4. 데이터 분석 | KPI 트리 → 퍼널 → 신규·재방문 → 기기·국가 → 할인 여부 → 주·일별, 민감도 확인 | [overview §4](docs/project_overview.md#4-데이터-분석), sql/3x |
 | 5. 해석·가설 검증 | 비율 차이 검정·로지스틱 회귀, 해석 재검토, A/B 기준값·표본 수 산출 | [overview §5](docs/project_overview.md#5-데이터-해석-및-가설-검증), notebooks, sql/4x |
+| 6. 데이터 모델 재구성 | 세션 테이블·대시보드 집계표를 dbt 모델로 이동, 기존 결과와 행 단위 일치 확인, 테스트 11개·계보 문서화 | [데이터 모델](#데이터-모델-dbt), `dbt/` |
 
 ### 가설 검증 결과
 
@@ -80,28 +82,62 @@
 
 ---
 
+## 데이터 모델 (dbt)
+
+- 세션 테이블과 대시보드 집계표를 dbt-core 1.12.8(BigQuery)로 관리
+- 목적: 마트 생성 순서·정의·품질 규칙을 코드로 고정해, 명령 하나로 같은 결과를 재현하고 규칙 위반을 자동으로 확인
+
+![dbt 계보 그래프](images/dbt_lineage.png)
+
+| 계층 | 모델 | 1행 | 내용 |
+|---|---|---|---|
+| staging | stg_ga4_events | 이벤트 | 필요한 컬럼·기간 필터, 세션 키 생성 |
+| intermediate | int_session_orders | 세션 × 주문번호 | 같은 주문 중복 기록 제거 |
+| intermediate | int_session_steps | 세션 | 단계별 기록 여부, 방문 순서, 기기, 국가 |
+| marts | fct_sessions | 세션 | 분석용 세션 테이블 (분석 SQL·대시보드의 공통 원천) |
+| marts | dash_daily | 날짜 × 신규/재방문 × 기기 × 국가 그룹 | 대시보드 기본 집계표 |
+| marts | dash_contribution | 묶음 × 구분 × 항목 | 시즌 → 1월 하락 기여도 |
+
+- 검증: `fct_sessions`는 재구성 전 세션 테이블과, 대시보드 마트 2개는 Tableau에 쓴 CSV와 양방향 `EXCEPT DISTINCT` 비교 결과 차이 0행
+- 테스트 11개: 세션 키 중복·결측, 날짜·기기·국가·기간 결측, 기간 값 범위, 세션 × 주문번호 중복, 구매 여부와 주문 수 일치·매출 음수 없음, 대시보드 세션 합계 = 세션 수, 기여도 묶음별 합계 100%
+- 국가 결측은 NULL이 아닌 '(not set)'으로 기록(2,882세션, 0.80%) → 컬럼 설명에 기록
+- `data/ab_design.csv`는 sql/40·41 결과를 정리한 A/B 기준값 요약표 (dbt 모델 아님)
+
+---
+
 ## 저장소 구조
 
 ```
-sql/                       번호 순서대로 실행 (각 파일 상단에 [목적] [결과 요약] [판단] [참고사항])
+dbt/                       데이터 모델 (dbt-core)
+  models/staging           원본 이벤트 정제
+  models/intermediate      주문 중복 제거, 세션별 단계 기록
+  models/marts             fct_sessions, dash_daily, dash_contribution (+ schema.yml 테스트·설명)
+  tests/                   직접 작성한 테스트 4개
+sql/                       분석 쿼리 (각 파일 상단에 [목적] [결과 요약] [판단] [참고사항])
   0x_explore               데이터 파악 (이벤트, 구매 중복, 일별 추이)
-  1x_build                 세션 테이블 생성·검증
+  1x_build                 세션 테이블 검증 (생성 쿼리 11번은 dbt로 이동)
   2x_quality               정합성 확인 (단계 건너뜀, 신규 정의, 매출 계산, 결측, 일별 기록 상태)
   3x_analysis              퍼널·신규/재방문·민감도·기기/국가·주/일별·KPI 트리·할인 확인
   4x_abtest                A/B 기준값(신규·재방문), 가드레일 기준, 장바구니 기록 없는 세션 확인
 notebooks/
   p1_stat_tests.ipynb      비율 차이 검정, 로지스틱 회귀, 표본 수·가드레일 계산, 문서 숫자 재계산
+data/                      대시보드 CSV (dash_daily, dash_contribution, ab_design)
 docs/
   project_overview.md      프로젝트 전체 정리
   hypotheses.md            가설별 근거·판정 기준·결과·행동 계획
   data_quality_checks.md   정합성 체크표 19개 항목
   design_notes.md          분석 결정과 근거, 해석 재검토 과정
   experiment_plan.md       A/B 테스트 실험 계획서
-images/                    README 그래프
+images/                    README 그래프, dbt 계보 그래프
+requirements.txt           dbt-core 1.12.8, dbt-bigquery 1.12.5 등 버전 고정
 ```
 
-- 핵심 쿼리: 11(세션 테이블) · 30(퍼널) · 31(신규 vs 재방문) · 39(일별 분자·분모) · 40(A/B 기준값)
-- 실행 순서: BigQuery 샌드박스에서 `10` → `11` 실행 후 나머지 실행 (프로젝트 ID는 본인 것으로 변경)
+- 핵심 코드: dbt `fct_sessions`(세션 테이블) · sql/30(퍼널) · 31(신규 vs 재방문) · 39(일별 분자·분모) · 40(A/B 기준값)
+- 실행 순서
+  1. `pip install -r requirements.txt`, `gcloud auth application-default login`
+  2. `dbt init`으로 본인 GCP 프로젝트·데이터셋 연결 (또는 `~/.dbt/profiles.yml` 작성)
+  3. `dbt` 폴더에서 `dbt build` → 마트 생성과 테스트 실행
+  4. 분석 SQL 실행 (테이블 경로의 프로젝트 ID·데이터셋은 본인 것으로 변경)
 - 노트북: SQL 결과 숫자를 직접 입력해 사용
 
 ---

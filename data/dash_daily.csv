@@ -1,0 +1,1503 @@
+date,period,is_peak,cart_ok,user_type,device,country_group,sessions,view_sessions,intent_sessions,checkout_sessions,payment_sessions,purchase_sessions,cart_sessions,revenue,orders
+2020-11-01,pre,false,false,신규,desktop,미국,534,105,14,14,2,2,0,135.0,2
+2020-11-01,pre,false,false,신규,desktop,미국 외,615,127,23,23,4,1,0,25.0,1
+2020-11-01,pre,false,false,신규,desktop,미상,7,2,0,0,0,0,0,,
+2020-11-01,pre,false,false,신규,mobile,미국,363,80,19,19,1,1,0,34.0,1
+2020-11-01,pre,false,false,신규,mobile,미국 외,412,83,10,10,3,2,0,105.0,2
+2020-11-01,pre,false,false,신규,mobile,미상,4,1,0,0,0,0,0,,
+2020-11-01,pre,false,false,신규,tablet,미국,16,3,0,0,0,0,0,,
+2020-11-01,pre,false,false,신규,tablet,미국 외,20,6,0,0,0,0,0,,
+2020-11-01,pre,false,false,신규,tablet,미상,1,0,0,0,0,0,0,,
+2020-11-01,pre,false,false,재방문,desktop,미국,163,35,9,9,8,2,0,179.0,2
+2020-11-01,pre,false,false,재방문,desktop,미국 외,205,34,11,11,8,4,0,227.0,4
+2020-11-01,pre,false,false,재방문,desktop,미상,4,1,1,1,0,0,0,,
+2020-11-01,pre,false,false,재방문,mobile,미국,132,42,8,8,3,1,1,13.0,1
+2020-11-01,pre,false,false,재방문,mobile,미국 외,135,16,0,0,0,0,0,,
+2020-11-01,pre,false,false,재방문,mobile,미상,1,0,0,0,0,0,0,,
+2020-11-01,pre,false,false,재방문,tablet,미국,2,0,0,0,0,0,0,,
+2020-11-01,pre,false,false,재방문,tablet,미국 외,11,3,0,0,0,0,0,,
+2020-11-02,pre,false,false,신규,desktop,미국,658,143,25,25,4,2,0,89.0,2
+2020-11-02,pre,false,false,신규,desktop,미국 외,795,186,28,28,5,5,0,306.0,5
+2020-11-02,pre,false,false,신규,desktop,미상,10,3,0,0,0,0,0,,
+2020-11-02,pre,false,false,신규,mobile,미국,458,87,13,13,2,2,0,52.0,2
+2020-11-02,pre,false,false,신규,mobile,미국 외,541,110,11,11,5,2,0,148.0,2
+2020-11-02,pre,false,false,신규,mobile,미상,8,2,0,0,0,0,0,,
+2020-11-02,pre,false,false,신규,tablet,미국,23,6,0,0,0,0,0,,
+2020-11-02,pre,false,false,신규,tablet,미국 외,29,8,1,1,1,1,0,56.0,1
+2020-11-02,pre,false,false,재방문,desktop,미국,273,64,14,14,10,8,0,873.0,8
+2020-11-02,pre,false,false,재방문,desktop,미국 외,414,90,15,15,11,9,0,1568.0,9
+2020-11-02,pre,false,false,재방문,desktop,미상,5,1,0,0,0,0,0,,
+2020-11-02,pre,false,false,재방문,mobile,미국,212,51,8,8,7,5,0,317.0,5
+2020-11-02,pre,false,false,재방문,mobile,미국 외,277,67,14,14,9,6,0,718.0,6
+2020-11-02,pre,false,false,재방문,mobile,미상,4,1,0,0,0,0,0,,
+2020-11-02,pre,false,false,재방문,tablet,미국,7,1,0,0,0,0,0,,
+2020-11-02,pre,false,false,재방문,tablet,미국 외,12,6,1,1,1,0,0,,
+2020-11-03,pre,false,false,신규,desktop,미국,963,176,24,24,9,6,0,282.0,6
+2020-11-03,pre,false,false,신규,desktop,미국 외,1169,198,28,28,8,6,0,417.0,6
+2020-11-03,pre,false,false,신규,desktop,미상,19,1,0,0,0,0,0,,
+2020-11-03,pre,false,false,신규,mobile,미국,618,109,13,13,1,1,0,183.0,1
+2020-11-03,pre,false,false,신규,mobile,미국 외,833,137,17,17,6,3,0,131.0,3
+2020-11-03,pre,false,false,신규,mobile,미상,14,0,0,0,0,0,0,,
+2020-11-03,pre,false,false,신규,tablet,미국,40,8,1,1,0,0,0,,
+2020-11-03,pre,false,false,신규,tablet,미국 외,49,8,2,2,0,0,0,,
+2020-11-03,pre,false,false,재방문,desktop,미국,409,98,19,19,17,12,0,1137.0,12
+2020-11-03,pre,false,false,재방문,desktop,미국 외,524,115,11,11,8,4,0,188.0,4
+2020-11-03,pre,false,false,재방문,desktop,미상,11,2,1,1,1,1,0,35.0,1
+2020-11-03,pre,false,false,재방문,mobile,미국,304,69,13,13,9,7,0,573.0,7
+2020-11-03,pre,false,false,재방문,mobile,미국 외,368,88,15,15,14,8,0,457.0,8
+2020-11-03,pre,false,false,재방문,mobile,미상,5,0,0,0,0,0,0,,
+2020-11-03,pre,false,false,재방문,tablet,미국,6,1,0,0,0,0,0,,
+2020-11-03,pre,false,false,재방문,tablet,미국 외,14,4,0,0,0,0,0,,
+2020-11-03,pre,false,false,재방문,tablet,미상,1,0,0,0,0,0,0,,
+2020-11-04,pre,false,false,신규,desktop,미국,742,143,18,18,2,1,0,83.0,1
+2020-11-04,pre,false,false,신규,desktop,미국 외,938,183,28,28,3,1,0,18.0,1
+2020-11-04,pre,false,false,신규,desktop,미상,12,1,0,0,0,0,0,,
+2020-11-04,pre,false,false,신규,mobile,미국,475,92,9,9,0,0,0,,
+2020-11-04,pre,false,false,신규,mobile,미국 외,619,132,14,14,2,1,0,110.0,1
+2020-11-04,pre,false,false,신규,mobile,미상,14,2,0,0,0,0,0,,
+2020-11-04,pre,false,false,신규,tablet,미국,24,4,0,0,0,0,0,,
+2020-11-04,pre,false,false,신규,tablet,미국 외,53,8,0,0,0,0,0,,
+2020-11-04,pre,false,false,재방문,desktop,미국,348,67,13,13,9,7,0,570.0,7
+2020-11-04,pre,false,false,재방문,desktop,미국 외,477,100,17,17,15,10,0,421.0,10
+2020-11-04,pre,false,false,재방문,desktop,미상,6,0,0,0,0,0,0,,
+2020-11-04,pre,false,false,재방문,mobile,미국,270,73,7,7,3,2,0,97.0,2
+2020-11-04,pre,false,false,재방문,mobile,미국 외,305,63,9,9,7,4,0,310.0,4
+2020-11-04,pre,false,false,재방문,mobile,미상,3,1,1,1,1,1,0,16.0,1
+2020-11-04,pre,false,false,재방문,tablet,미국,18,4,0,0,0,0,0,,
+2020-11-04,pre,false,false,재방문,tablet,미국 외,21,6,2,2,2,1,0,22.0,1
+2020-11-05,pre,false,false,신규,desktop,미국,567,142,24,24,6,2,0,163.0,2
+2020-11-05,pre,false,false,신규,desktop,미국 외,811,180,21,21,9,4,0,308.0,4
+2020-11-05,pre,false,false,신규,desktop,미상,14,7,2,2,0,0,0,,
+2020-11-05,pre,false,false,신규,mobile,미국,433,92,11,11,0,0,0,,
+2020-11-05,pre,false,false,신규,mobile,미국 외,557,120,24,24,3,2,0,63.0,2
+2020-11-05,pre,false,false,신규,mobile,미상,6,2,0,0,0,0,0,,
+2020-11-05,pre,false,false,신규,tablet,미국,24,7,1,1,1,1,0,120.0,1
+2020-11-05,pre,false,false,신규,tablet,미국 외,35,16,4,4,1,0,0,,
+2020-11-05,pre,false,false,신규,tablet,미상,1,0,0,0,0,0,0,,
+2020-11-05,pre,false,false,재방문,desktop,미국,326,72,11,11,10,6,0,225.0,6
+2020-11-05,pre,false,false,재방문,desktop,미국 외,454,104,8,8,5,4,0,279.0,4
+2020-11-05,pre,false,false,재방문,desktop,미상,5,1,0,0,0,0,0,,
+2020-11-05,pre,false,false,재방문,mobile,미국,273,60,8,8,5,2,0,317.0,2
+2020-11-05,pre,false,false,재방문,mobile,미국 외,293,70,13,13,8,5,0,317.0,5
+2020-11-05,pre,false,false,재방문,mobile,미상,10,3,0,0,0,0,0,,
+2020-11-05,pre,false,false,재방문,tablet,미국,13,2,0,0,0,0,0,,
+2020-11-05,pre,false,false,재방문,tablet,미국 외,18,2,0,0,0,0,0,,
+2020-11-06,pre,false,false,신규,desktop,미국,528,127,22,22,8,6,0,404.0,6
+2020-11-06,pre,false,false,신규,desktop,미국 외,656,179,29,29,10,5,0,210.0,5
+2020-11-06,pre,false,false,신규,desktop,미상,8,0,0,0,0,0,0,,
+2020-11-06,pre,false,false,신규,mobile,미국,343,84,14,14,9,5,0,361.0,5
+2020-11-06,pre,false,false,신규,mobile,미국 외,479,138,29,29,6,2,0,62.0,2
+2020-11-06,pre,false,false,신규,mobile,미상,7,4,1,1,0,0,0,,
+2020-11-06,pre,false,false,신규,tablet,미국,20,6,1,1,0,0,0,,
+2020-11-06,pre,false,false,신규,tablet,미국 외,25,5,0,0,0,0,0,,
+2020-11-06,pre,false,false,신규,tablet,미상,1,0,0,0,0,0,0,,
+2020-11-06,pre,false,false,재방문,desktop,미국,301,87,17,17,12,8,0,408.0,8
+2020-11-06,pre,false,false,재방문,desktop,미국 외,419,95,15,15,11,8,0,722.0,8
+2020-11-06,pre,false,false,재방문,desktop,미상,6,1,0,0,0,0,0,,
+2020-11-06,pre,false,false,재방문,mobile,미국,217,54,13,13,8,4,0,166.0,4
+2020-11-06,pre,false,false,재방문,mobile,미국 외,275,65,11,11,10,7,0,284.0,7
+2020-11-06,pre,false,false,재방문,mobile,미상,3,1,0,0,0,0,0,,
+2020-11-06,pre,false,false,재방문,tablet,미국,14,6,1,1,1,1,0,32.0,1
+2020-11-06,pre,false,false,재방문,tablet,미국 외,17,2,2,2,2,2,0,231.0,2
+2020-11-07,pre,false,false,신규,desktop,미국,375,103,26,26,9,8,0,470.0,8
+2020-11-07,pre,false,false,신규,desktop,미국 외,518,138,31,31,5,3,0,114.0,3
+2020-11-07,pre,false,false,신규,desktop,미상,9,1,0,0,0,0,0,,
+2020-11-07,pre,false,false,신규,mobile,미국,294,89,14,14,5,3,0,365.0,3
+2020-11-07,pre,false,false,신규,mobile,미국 외,345,89,12,12,4,2,0,363.0,2
+2020-11-07,pre,false,false,신규,mobile,미상,2,0,0,0,0,0,0,,
+2020-11-07,pre,false,false,신규,tablet,미국,19,5,1,1,0,0,0,,
+2020-11-07,pre,false,false,신규,tablet,미국 외,8,3,0,0,0,0,0,,
+2020-11-07,pre,false,false,재방문,desktop,미국,150,44,5,5,5,2,0,172.0,2
+2020-11-07,pre,false,false,재방문,desktop,미국 외,223,35,6,6,6,3,0,294.0,3
+2020-11-07,pre,false,false,재방문,desktop,미상,3,0,0,0,0,0,0,,
+2020-11-07,pre,false,false,재방문,mobile,미국,127,28,4,4,3,1,0,4.0,1
+2020-11-07,pre,false,false,재방문,mobile,미국 외,175,46,10,10,8,6,0,334.0,6
+2020-11-07,pre,false,false,재방문,mobile,미상,1,0,0,0,0,0,0,,
+2020-11-07,pre,false,false,재방문,tablet,미국,10,2,0,0,0,0,0,,
+2020-11-07,pre,false,false,재방문,tablet,미국 외,12,6,2,2,0,0,0,,
+2020-11-08,pre,false,false,신규,desktop,미국,412,101,18,18,5,3,0,193.0,3
+2020-11-08,pre,false,false,신규,desktop,미국 외,506,116,24,24,4,2,0,222.0,2
+2020-11-08,pre,false,false,신규,desktop,미상,4,2,1,1,0,0,0,,
+2020-11-08,pre,false,false,신규,mobile,미국,253,69,19,19,8,6,0,269.0,6
+2020-11-08,pre,false,false,신규,mobile,미국 외,335,92,13,13,6,2,0,48.0,2
+2020-11-08,pre,false,false,신규,mobile,미상,8,4,0,0,0,0,0,,
+2020-11-08,pre,false,false,신규,tablet,미국,7,1,0,0,0,0,0,,
+2020-11-08,pre,false,false,신규,tablet,미국 외,21,6,1,1,0,0,0,,
+2020-11-08,pre,false,false,재방문,desktop,미국,137,22,4,4,3,3,0,849.0,3
+2020-11-08,pre,false,false,재방문,desktop,미국 외,216,35,9,9,9,6,0,1216.0,6
+2020-11-08,pre,false,false,재방문,desktop,미상,2,0,0,0,0,0,0,,
+2020-11-08,pre,false,false,재방문,mobile,미국,116,25,5,5,4,4,0,299.0,4
+2020-11-08,pre,false,false,재방문,mobile,미국 외,130,22,4,4,4,3,0,276.0,3
+2020-11-08,pre,false,false,재방문,mobile,미상,1,1,0,0,0,0,0,,
+2020-11-08,pre,false,false,재방문,tablet,미국,9,2,1,1,1,1,0,115.0,1
+2020-11-08,pre,false,false,재방문,tablet,미국 외,6,1,1,1,1,1,0,69.0,1
+2020-11-09,pre,false,false,신규,desktop,미국,577,129,20,20,8,4,0,298.0,4
+2020-11-09,pre,false,false,신규,desktop,미국 외,649,167,29,29,8,5,0,151.0,5
+2020-11-09,pre,false,false,신규,desktop,미상,16,3,1,1,1,1,0,25.0,1
+2020-11-09,pre,false,false,신규,mobile,미국,347,95,14,14,3,1,0,22.0,1
+2020-11-09,pre,false,false,신규,mobile,미국 외,464,109,20,20,4,2,0,108.0,2
+2020-11-09,pre,false,false,신규,mobile,미상,7,5,0,0,0,0,0,,
+2020-11-09,pre,false,false,신규,tablet,미국,25,4,0,0,0,0,0,,
+2020-11-09,pre,false,false,신규,tablet,미국 외,35,5,0,0,0,0,0,,
+2020-11-09,pre,false,false,재방문,desktop,미국,265,58,14,14,11,4,0,126.0,4
+2020-11-09,pre,false,false,재방문,desktop,미국 외,394,99,16,16,12,10,0,484.0,10
+2020-11-09,pre,false,false,재방문,desktop,미상,3,0,0,0,0,0,0,,
+2020-11-09,pre,false,false,재방문,mobile,미국,201,54,9,9,7,6,0,258.0,6
+2020-11-09,pre,false,false,재방문,mobile,미국 외,251,57,11,11,9,9,0,477.0,9
+2020-11-09,pre,false,false,재방문,mobile,미상,4,2,1,1,1,1,0,55.0,1
+2020-11-09,pre,false,false,재방문,tablet,미국,13,1,0,0,0,0,0,,
+2020-11-09,pre,false,false,재방문,tablet,미국 외,17,2,0,0,0,0,0,,
+2020-11-09,pre,false,false,재방문,tablet,미상,3,1,0,0,0,0,0,,
+2020-11-10,pre,false,false,신규,desktop,미국,610,154,22,22,7,3,0,229.0,3
+2020-11-10,pre,false,false,신규,desktop,미국 외,805,194,31,31,13,8,0,644.0,8
+2020-11-10,pre,false,false,신규,desktop,미상,15,4,1,1,1,1,0,55.0,1
+2020-11-10,pre,false,false,신규,mobile,미국,441,109,15,15,2,1,0,62.0,1
+2020-11-10,pre,false,false,신규,mobile,미국 외,564,122,29,29,12,10,0,428.0,10
+2020-11-10,pre,false,false,신규,mobile,미상,10,3,0,0,0,0,0,,
+2020-11-10,pre,false,false,신규,tablet,미국,22,5,0,0,0,0,0,,
+2020-11-10,pre,false,false,신규,tablet,미국 외,21,7,1,1,0,0,0,,
+2020-11-10,pre,false,false,재방문,desktop,미국,314,96,21,21,16,10,0,652.0,10
+2020-11-10,pre,false,false,재방문,desktop,미국 외,441,101,18,18,16,11,0,738.0,11
+2020-11-10,pre,false,false,재방문,desktop,미상,12,3,2,2,1,1,0,12.0,1
+2020-11-10,pre,false,false,재방문,mobile,미국,257,68,18,18,16,11,0,780.0,11
+2020-11-10,pre,false,false,재방문,mobile,미국 외,283,78,16,16,14,7,0,414.0,7
+2020-11-10,pre,false,false,재방문,mobile,미상,3,1,0,0,0,0,0,,
+2020-11-10,pre,false,false,재방문,tablet,미국,10,4,0,0,0,0,0,,
+2020-11-10,pre,false,false,재방문,tablet,미국 외,15,4,0,0,0,0,0,,
+2020-11-10,pre,false,false,재방문,tablet,미상,1,0,0,0,0,0,0,,
+2020-11-11,pre,false,false,신규,desktop,미국,615,142,22,22,9,6,0,275.0,6
+2020-11-11,pre,false,false,신규,desktop,미국 외,795,203,23,23,9,7,0,257.0,7
+2020-11-11,pre,false,false,신규,desktop,미상,13,2,0,0,0,0,0,,
+2020-11-11,pre,false,false,신규,mobile,미국,422,101,15,15,4,2,0,237.0,2
+2020-11-11,pre,false,false,신규,mobile,미국 외,562,135,32,32,12,8,0,416.0,8
+2020-11-11,pre,false,false,신규,mobile,미상,11,3,0,0,0,0,0,,
+2020-11-11,pre,false,false,신규,tablet,미국,27,5,1,1,1,1,0,10.0,1
+2020-11-11,pre,false,false,신규,tablet,미국 외,37,9,2,2,0,0,0,,
+2020-11-11,pre,false,false,신규,tablet,미상,2,1,0,0,0,0,0,,
+2020-11-11,pre,false,false,재방문,desktop,미국,380,86,22,22,18,12,0,670.0,12
+2020-11-11,pre,false,false,재방문,desktop,미국 외,410,109,24,24,18,12,0,682.0,12
+2020-11-11,pre,false,false,재방문,desktop,미상,14,1,0,0,0,0,0,,
+2020-11-11,pre,false,false,재방문,mobile,미국,230,54,7,7,6,6,0,576.0,6
+2020-11-11,pre,false,false,재방문,mobile,미국 외,261,88,15,15,13,8,0,1237.0,8
+2020-11-11,pre,false,false,재방문,mobile,미상,2,1,1,1,1,1,0,60.0,1
+2020-11-11,pre,false,false,재방문,tablet,미국,10,1,0,0,0,0,0,,
+2020-11-11,pre,false,false,재방문,tablet,미국 외,18,3,0,0,0,0,0,,
+2020-11-12,pre,false,false,신규,desktop,미국,629,165,26,26,6,4,0,338.0,4
+2020-11-12,pre,false,false,신규,desktop,미국 외,726,166,31,31,13,6,0,211.0,6
+2020-11-12,pre,false,false,신규,desktop,미상,11,6,1,1,0,0,0,,
+2020-11-12,pre,false,false,신규,mobile,미국,401,105,14,14,4,2,0,167.0,2
+2020-11-12,pre,false,false,신규,mobile,미국 외,497,119,23,23,8,4,0,112.0,4
+2020-11-12,pre,false,false,신규,mobile,미상,8,1,0,0,0,0,0,,
+2020-11-12,pre,false,false,신규,tablet,미국,15,3,0,0,0,0,0,,
+2020-11-12,pre,false,false,신규,tablet,미국 외,31,6,0,0,0,0,0,,
+2020-11-12,pre,false,false,재방문,desktop,미국,374,109,18,18,15,11,0,787.0,12
+2020-11-12,pre,false,false,재방문,desktop,미국 외,421,102,21,21,10,8,0,458.0,8
+2020-11-12,pre,false,false,재방문,desktop,미상,1,0,0,0,0,0,0,,
+2020-11-12,pre,false,false,재방문,mobile,미국,251,72,15,15,13,6,0,592.0,7
+2020-11-12,pre,false,false,재방문,mobile,미국 외,307,89,20,20,17,10,0,684.0,11
+2020-11-12,pre,false,false,재방문,mobile,미상,4,1,0,0,0,0,0,,
+2020-11-12,pre,false,false,재방문,tablet,미국,4,0,0,0,0,0,0,,
+2020-11-12,pre,false,false,재방문,tablet,미국 외,13,6,0,0,0,0,0,,
+2020-11-13,pre,false,false,신규,desktop,미국,552,166,34,34,14,10,0,841.0,13
+2020-11-13,pre,false,false,신규,desktop,미국 외,708,169,37,37,14,6,0,466.0,7
+2020-11-13,pre,false,false,신규,desktop,미상,3,1,0,0,0,0,0,,
+2020-11-13,pre,false,false,신규,mobile,미국,350,85,21,21,5,3,0,142.0,3
+2020-11-13,pre,false,false,신규,mobile,미국 외,506,101,15,15,3,2,0,123.0,2
+2020-11-13,pre,false,false,신규,mobile,미상,5,2,0,0,0,0,0,,
+2020-11-13,pre,false,false,신규,tablet,미국,29,9,2,2,0,0,0,,
+2020-11-13,pre,false,false,신규,tablet,미국 외,31,10,2,2,0,0,0,,
+2020-11-13,pre,false,false,재방문,desktop,미국,331,75,19,19,17,14,0,694.0,14
+2020-11-13,pre,false,false,재방문,desktop,미국 외,352,100,25,25,22,15,0,1202.0,20
+2020-11-13,pre,false,false,재방문,desktop,미상,2,0,0,0,0,0,0,,
+2020-11-13,pre,false,false,재방문,mobile,미국,190,57,8,8,6,4,0,217.0,4
+2020-11-13,pre,false,false,재방문,mobile,미국 외,247,73,20,20,18,15,0,2065.0,15
+2020-11-13,pre,false,false,재방문,mobile,미상,5,3,1,1,0,0,0,,
+2020-11-13,pre,false,false,재방문,tablet,미국,15,4,2,2,2,0,0,,
+2020-11-13,pre,false,false,재방문,tablet,미국 외,11,3,0,0,0,0,0,,
+2020-11-13,pre,false,false,재방문,tablet,미상,1,0,0,0,0,0,0,,
+2020-11-14,pre,false,false,신규,desktop,미국,423,103,19,19,3,2,0,130.0,2
+2020-11-14,pre,false,false,신규,desktop,미국 외,522,144,25,25,5,4,0,276.0,4
+2020-11-14,pre,false,false,신규,desktop,미상,3,0,0,0,0,0,0,,
+2020-11-14,pre,false,false,신규,mobile,미국,258,72,13,13,5,1,0,97.0,1
+2020-11-14,pre,false,false,신규,mobile,미국 외,389,82,12,12,3,1,0,44.0,1
+2020-11-14,pre,false,false,신규,mobile,미상,7,1,0,0,0,0,0,,
+2020-11-14,pre,false,false,신규,tablet,미국,21,6,2,2,1,0,0,,
+2020-11-14,pre,false,false,신규,tablet,미국 외,19,1,0,0,0,0,0,,
+2020-11-14,pre,false,false,재방문,desktop,미국,166,38,6,6,4,3,0,225.0,4
+2020-11-14,pre,false,false,재방문,desktop,미국 외,239,67,14,14,11,8,0,851.0,8
+2020-11-14,pre,false,false,재방문,desktop,미상,2,1,0,0,0,0,0,,
+2020-11-14,pre,false,false,재방문,mobile,미국,108,22,4,4,4,3,0,261.0,3
+2020-11-14,pre,false,false,재방문,mobile,미국 외,187,45,11,11,11,7,0,454.0,7
+2020-11-14,pre,false,false,재방문,mobile,미상,1,0,0,0,0,0,0,,
+2020-11-14,pre,false,false,재방문,tablet,미국,4,0,0,0,0,0,0,,
+2020-11-14,pre,false,false,재방문,tablet,미국 외,11,3,0,0,0,0,0,,
+2020-11-15,pre,false,false,신규,desktop,미국,395,95,17,17,7,2,0,140.0,2
+2020-11-15,pre,false,false,신규,desktop,미국 외,501,110,26,26,6,3,0,191.0,3
+2020-11-15,pre,false,false,신규,desktop,미상,10,4,2,2,0,0,0,,
+2020-11-15,pre,false,false,신규,mobile,미국,279,78,17,17,2,1,0,20.0,1
+2020-11-15,pre,false,false,신규,mobile,미국 외,360,81,18,18,4,2,0,86.0,2
+2020-11-15,pre,false,false,신규,mobile,미상,6,0,0,0,0,0,0,,
+2020-11-15,pre,false,false,신규,tablet,미국,14,1,0,0,0,0,0,,
+2020-11-15,pre,false,false,신규,tablet,미국 외,17,3,0,0,0,0,0,,
+2020-11-15,pre,false,false,재방문,desktop,미국,162,29,9,9,8,4,0,224.0,4
+2020-11-15,pre,false,false,재방문,desktop,미국 외,199,40,12,12,6,5,0,473.0,5
+2020-11-15,pre,false,false,재방문,desktop,미상,6,3,1,1,1,0,0,,
+2020-11-15,pre,false,false,재방문,mobile,미국,101,24,3,3,2,2,0,55.0,2
+2020-11-15,pre,false,false,재방문,mobile,미국 외,145,26,4,4,4,3,0,190.0,3
+2020-11-15,pre,false,false,재방문,mobile,미상,3,0,0,0,0,0,0,,
+2020-11-15,pre,false,false,재방문,tablet,미국,8,2,1,1,1,1,0,174.0,1
+2020-11-15,pre,false,false,재방문,tablet,미국 외,7,2,0,0,0,0,0,,
+2020-11-16,pre,false,false,신규,desktop,미국,616,159,33,24,13,10,10,938.0,10
+2020-11-16,pre,false,false,신규,desktop,미국 외,760,184,28,26,6,4,8,156.0,4
+2020-11-16,pre,false,false,신규,desktop,미상,7,1,0,0,0,0,0,,
+2020-11-16,pre,false,false,신규,mobile,미국,429,98,21,19,7,6,4,411.0,6
+2020-11-16,pre,false,false,신규,mobile,미국 외,496,122,22,22,10,7,2,825.0,7
+2020-11-16,pre,false,false,신규,mobile,미상,7,1,1,1,0,0,0,,
+2020-11-16,pre,false,false,신규,tablet,미국,17,2,1,1,0,0,1,,
+2020-11-16,pre,false,false,신규,tablet,미국 외,30,9,3,3,3,2,0,56.0,2
+2020-11-16,pre,false,false,재방문,desktop,미국,307,75,18,16,15,11,4,681.0,11
+2020-11-16,pre,false,false,재방문,desktop,미국 외,350,86,23,22,20,11,4,587.0,11
+2020-11-16,pre,false,false,재방문,desktop,미상,3,1,0,0,0,0,0,,
+2020-11-16,pre,false,false,재방문,mobile,미국,214,65,13,12,10,7,1,499.0,7
+2020-11-16,pre,false,false,재방문,mobile,미국 외,258,65,18,18,17,8,1,783.0,8
+2020-11-16,pre,false,false,재방문,mobile,미상,11,3,0,0,0,0,0,,
+2020-11-16,pre,false,false,재방문,tablet,미국,12,3,1,1,1,1,0,40.0,1
+2020-11-16,pre,false,false,재방문,tablet,미국 외,15,3,0,0,0,0,0,,
+2020-11-17,pre,false,false,신규,desktop,미국,673,183,43,25,7,7,36,446.0,7
+2020-11-17,pre,false,false,신규,desktop,미국 외,808,222,64,34,15,12,58,1247.0,16
+2020-11-17,pre,false,false,신규,desktop,미상,16,3,1,1,0,0,1,,
+2020-11-17,pre,false,false,신규,mobile,미국,449,109,29,20,4,3,23,235.0,8
+2020-11-17,pre,false,false,신규,mobile,미국 외,587,138,41,26,8,5,35,501.0,5
+2020-11-17,pre,false,false,신규,mobile,미상,7,3,2,0,0,0,2,,
+2020-11-17,pre,false,false,신규,tablet,미국,20,6,2,1,0,0,2,,
+2020-11-17,pre,false,false,신규,tablet,미국 외,32,8,4,2,2,0,2,,
+2020-11-17,pre,false,false,재방문,desktop,미국,360,94,29,21,19,12,17,809.0,12
+2020-11-17,pre,false,false,재방문,desktop,미국 외,430,124,34,25,25,19,21,1325.0,21
+2020-11-17,pre,false,false,재방문,desktop,미상,9,0,0,0,0,0,0,,
+2020-11-17,pre,false,false,재방문,mobile,미국,309,94,40,27,23,14,30,1110.0,14
+2020-11-17,pre,false,false,재방문,mobile,미국 외,326,85,29,17,16,13,17,554.0,15
+2020-11-17,pre,false,false,재방문,mobile,미상,8,3,1,0,0,0,1,,
+2020-11-17,pre,false,false,재방문,tablet,미국,8,2,0,0,0,0,0,,
+2020-11-17,pre,false,false,재방문,tablet,미국 외,21,4,3,1,1,0,2,,
+2020-11-18,pre,false,false,신규,desktop,미국,693,178,37,23,7,5,30,785.0,6
+2020-11-18,pre,false,false,신규,desktop,미국 외,796,211,46,18,8,5,41,322.0,6
+2020-11-18,pre,false,false,신규,desktop,미상,10,0,0,0,0,0,0,,
+2020-11-18,pre,false,false,신규,mobile,미국,481,130,36,23,11,7,27,435.0,9
+2020-11-18,pre,false,false,신규,mobile,미국 외,622,139,37,22,8,5,30,193.0,5
+2020-11-18,pre,false,false,신규,mobile,미상,2,1,0,0,0,0,0,,
+2020-11-18,pre,false,false,신규,tablet,미국,27,4,2,2,0,0,1,,
+2020-11-18,pre,false,false,신규,tablet,미국 외,30,9,1,1,1,0,1,,
+2020-11-18,pre,false,false,재방문,desktop,미국,426,108,38,30,21,8,25,369.0,9
+2020-11-18,pre,false,false,재방문,desktop,미국 외,434,104,29,17,15,8,20,890.0,12
+2020-11-18,pre,false,false,재방문,desktop,미상,4,0,0,0,0,0,0,,
+2020-11-18,pre,false,false,재방문,mobile,미국,234,54,14,10,9,7,10,356.0,7
+2020-11-18,pre,false,false,재방문,mobile,미국 외,325,88,28,13,9,5,22,803.0,5
+2020-11-18,pre,false,false,재방문,mobile,미상,1,1,0,0,0,0,0,,
+2020-11-18,pre,false,false,재방문,tablet,미국,16,4,0,0,0,0,0,,
+2020-11-18,pre,false,false,재방문,tablet,미국 외,25,2,0,0,0,0,0,,
+2020-11-19,pre,false,false,신규,desktop,미국,684,186,25,21,10,5,7,686.0,5
+2020-11-19,pre,false,false,신규,desktop,미국 외,911,218,24,20,6,6,5,233.0,6
+2020-11-19,pre,false,false,신규,desktop,미상,15,3,0,0,0,0,0,,
+2020-11-19,pre,false,false,신규,mobile,미국,436,108,15,11,6,3,5,223.0,3
+2020-11-19,pre,false,false,신규,mobile,미국 외,597,153,17,15,6,5,3,563.0,6
+2020-11-19,pre,false,false,신규,mobile,미상,5,1,0,0,0,0,0,,
+2020-11-19,pre,false,false,신규,tablet,미국,29,12,1,1,0,0,0,,
+2020-11-19,pre,false,false,신규,tablet,미국 외,38,14,3,3,0,0,0,,
+2020-11-19,pre,false,false,신규,tablet,미상,3,0,0,0,0,0,0,,
+2020-11-19,pre,false,false,재방문,desktop,미국,386,96,19,17,14,8,5,389.0,8
+2020-11-19,pre,false,false,재방문,desktop,미국 외,506,135,23,18,13,9,6,409.0,9
+2020-11-19,pre,false,false,재방문,desktop,미상,11,3,0,0,0,0,0,,
+2020-11-19,pre,false,false,재방문,mobile,미국,213,59,10,7,7,3,4,259.0,4
+2020-11-19,pre,false,false,재방문,mobile,미국 외,328,74,16,14,12,8,4,611.0,8
+2020-11-19,pre,false,false,재방문,mobile,미상,1,1,0,0,0,0,0,,
+2020-11-19,pre,false,false,재방문,tablet,미국,12,2,0,0,0,0,0,,
+2020-11-19,pre,false,false,재방문,tablet,미국 외,14,2,0,0,0,0,0,,
+2020-11-20,pre,false,false,신규,desktop,미국,672,177,19,19,4,1,0,30.0,1
+2020-11-20,pre,false,false,신규,desktop,미국 외,805,204,17,17,6,5,0,225.0,5
+2020-11-20,pre,false,false,신규,desktop,미상,11,3,0,0,0,0,0,,
+2020-11-20,pre,false,false,신규,mobile,미국,506,133,20,20,4,4,0,166.0,4
+2020-11-20,pre,false,false,신규,mobile,미국 외,603,169,24,24,7,6,1,284.0,6
+2020-11-20,pre,false,false,신규,mobile,미상,7,1,0,0,0,0,0,,
+2020-11-20,pre,false,false,신규,tablet,미국,23,5,0,0,0,0,0,,
+2020-11-20,pre,false,false,신규,tablet,미국 외,31,6,2,2,0,0,0,,
+2020-11-20,pre,false,false,재방문,desktop,미국,414,105,14,14,9,9,0,657.0,9
+2020-11-20,pre,false,false,재방문,desktop,미국 외,439,130,26,25,23,15,1,1020.0,15
+2020-11-20,pre,false,false,재방문,desktop,미상,12,3,0,0,0,0,0,,
+2020-11-20,pre,false,false,재방문,mobile,미국,240,69,15,15,12,10,0,858.0,10
+2020-11-20,pre,false,false,재방문,mobile,미국 외,331,83,26,25,17,12,1,847.0,13
+2020-11-20,pre,false,false,재방문,mobile,미상,8,1,0,0,0,0,0,,
+2020-11-20,pre,false,false,재방문,tablet,미국,13,3,0,0,0,0,0,,
+2020-11-20,pre,false,false,재방문,tablet,미국 외,11,3,0,0,0,0,0,,
+2020-11-20,pre,false,false,재방문,tablet,미상,1,0,0,0,0,0,0,,
+2020-11-21,pre,false,false,신규,desktop,미국,552,144,25,25,7,6,0,860.0,6
+2020-11-21,pre,false,false,신규,desktop,미국 외,711,182,29,29,3,0,0,,
+2020-11-21,pre,false,false,신규,desktop,미상,9,3,1,1,0,0,0,,
+2020-11-21,pre,false,false,신규,mobile,미국,375,99,11,11,4,2,0,76.0,2
+2020-11-21,pre,false,false,신규,mobile,미국 외,484,134,19,19,2,2,0,79.0,2
+2020-11-21,pre,false,false,신규,mobile,미상,12,2,0,0,0,0,0,,
+2020-11-21,pre,false,false,신규,tablet,미국,17,3,0,0,0,0,0,,
+2020-11-21,pre,false,false,신규,tablet,미국 외,36,12,3,3,1,1,0,22.0,1
+2020-11-21,pre,false,false,재방문,desktop,미국,279,54,6,6,4,4,0,281.0,4
+2020-11-21,pre,false,false,재방문,desktop,미국 외,305,69,12,12,12,8,0,207.0,8
+2020-11-21,pre,false,false,재방문,desktop,미상,3,0,0,0,0,0,0,,
+2020-11-21,pre,false,false,재방문,mobile,미국,176,47,8,8,5,5,0,196.0,5
+2020-11-21,pre,false,false,재방문,mobile,미국 외,204,57,10,10,10,5,0,137.0,5
+2020-11-21,pre,false,false,재방문,mobile,미상,2,0,0,0,0,0,0,,
+2020-11-21,pre,false,false,재방문,tablet,미국,8,2,0,0,0,0,0,,
+2020-11-21,pre,false,false,재방문,tablet,미국 외,16,6,1,1,1,1,0,161.0,1
+2020-11-21,pre,false,false,재방문,tablet,미상,1,0,0,0,0,0,0,,
+2020-11-22,pre,false,false,신규,desktop,미국,497,129,26,26,5,3,0,327.0,4
+2020-11-22,pre,false,false,신규,desktop,미국 외,659,154,21,21,8,3,0,206.0,4
+2020-11-22,pre,false,false,신규,desktop,미상,14,3,0,0,0,0,0,,
+2020-11-22,pre,false,false,신규,mobile,미국,303,78,10,10,1,1,0,22.0,1
+2020-11-22,pre,false,false,신규,mobile,미국 외,392,115,20,20,8,7,0,360.0,7
+2020-11-22,pre,false,false,신규,mobile,미상,6,0,0,0,0,0,0,,
+2020-11-22,pre,false,false,신규,tablet,미국,19,2,0,0,0,0,0,,
+2020-11-22,pre,false,false,신규,tablet,미국 외,26,4,0,0,0,0,0,,
+2020-11-22,pre,false,false,재방문,desktop,미국,216,44,6,6,6,4,0,83.0,4
+2020-11-22,pre,false,false,재방문,desktop,미국 외,247,65,9,9,6,4,0,366.0,4
+2020-11-22,pre,false,false,재방문,desktop,미상,3,0,0,0,0,0,0,,
+2020-11-22,pre,false,false,재방문,mobile,미국,122,36,9,9,6,3,0,81.0,3
+2020-11-22,pre,false,false,재방문,mobile,미국 외,159,35,6,6,6,4,0,269.0,4
+2020-11-22,pre,false,false,재방문,mobile,미상,8,1,1,1,0,0,0,,
+2020-11-22,pre,false,false,재방문,tablet,미국,6,2,0,0,0,0,0,,
+2020-11-22,pre,false,false,재방문,tablet,미국 외,10,2,1,1,0,0,0,,
+2020-11-23,season,false,false,신규,desktop,미국,687,168,29,29,6,3,0,158.0,3
+2020-11-23,season,false,false,신규,desktop,미국 외,866,204,31,31,11,7,0,590.0,12
+2020-11-23,season,false,false,신규,desktop,미상,11,5,2,2,0,0,0,,
+2020-11-23,season,false,false,신규,mobile,미국,480,109,20,20,9,5,0,367.0,5
+2020-11-23,season,false,false,신규,mobile,미국 외,564,144,21,21,8,5,0,392.0,5
+2020-11-23,season,false,false,신규,mobile,미상,10,1,0,0,0,0,0,,
+2020-11-23,season,false,false,신규,tablet,미국,26,6,2,2,1,0,0,,
+2020-11-23,season,false,false,신규,tablet,미국 외,35,11,1,1,1,1,0,0.0,1
+2020-11-23,season,false,false,재방문,desktop,미국,306,64,15,15,11,9,0,754.0,9
+2020-11-23,season,false,false,재방문,desktop,미국 외,398,110,22,22,17,13,0,511.0,13
+2020-11-23,season,false,false,재방문,desktop,미상,9,3,1,1,1,1,0,24.0,1
+2020-11-23,season,false,false,재방문,mobile,미국,240,51,12,12,11,11,0,762.0,11
+2020-11-23,season,false,false,재방문,mobile,미국 외,301,69,11,11,9,6,0,485.0,11
+2020-11-23,season,false,false,재방문,mobile,미상,1,0,0,0,0,0,0,,
+2020-11-23,season,false,false,재방문,tablet,미국,7,2,0,0,0,0,0,,
+2020-11-23,season,false,false,재방문,tablet,미국 외,18,8,5,5,5,3,0,389.0,3
+2020-11-23,season,false,false,재방문,tablet,미상,1,0,0,0,0,0,0,,
+2020-11-24,season,false,false,신규,desktop,미국,783,193,37,37,16,11,0,1095.0,12
+2020-11-24,season,false,false,신규,desktop,미국 외,934,245,41,41,23,19,0,1326.0,19
+2020-11-24,season,false,false,신규,desktop,미상,13,2,0,0,0,0,0,,
+2020-11-24,season,false,false,신규,mobile,미국,485,114,15,15,6,1,0,270.0,1
+2020-11-24,season,false,false,신규,mobile,미국 외,631,174,26,26,14,11,0,681.0,11
+2020-11-24,season,false,false,신규,mobile,미상,9,0,0,0,0,0,0,,
+2020-11-24,season,false,false,신규,tablet,미국,22,7,0,0,0,0,0,,
+2020-11-24,season,false,false,신규,tablet,미국 외,36,7,3,3,0,0,0,,
+2020-11-24,season,false,false,재방문,desktop,미국,392,99,22,22,17,14,0,980.0,14
+2020-11-24,season,false,false,재방문,desktop,미국 외,454,117,23,23,21,14,0,772.0,19
+2020-11-24,season,false,false,재방문,desktop,미상,9,3,0,0,0,0,0,,
+2020-11-24,season,false,false,재방문,mobile,미국,262,61,16,16,14,11,0,735.0,13
+2020-11-24,season,false,false,재방문,mobile,미국 외,356,101,26,26,22,15,0,1406.0,18
+2020-11-24,season,false,false,재방문,mobile,미상,4,0,0,0,0,0,0,,
+2020-11-24,season,false,false,재방문,tablet,미국,15,6,1,1,1,1,0,60.0,1
+2020-11-24,season,false,false,재방문,tablet,미국 외,16,3,0,0,0,0,0,,
+2020-11-24,season,false,false,재방문,tablet,미상,1,0,0,0,0,0,0,,
+2020-11-25,season,false,false,신규,desktop,미국,842,196,42,33,11,5,17,465.0,5
+2020-11-25,season,false,false,신규,desktop,미국 외,966,245,43,36,16,11,11,474.0,13
+2020-11-25,season,false,false,신규,desktop,미상,12,3,1,1,1,1,0,32.0,1
+2020-11-25,season,false,false,신규,mobile,미국,518,113,17,13,4,1,5,588.0,1
+2020-11-25,season,false,false,신규,mobile,미국 외,686,180,38,32,14,7,11,630.0,9
+2020-11-25,season,false,false,신규,mobile,미상,11,4,0,0,0,0,0,,
+2020-11-25,season,false,false,신규,tablet,미국,25,5,2,2,1,0,0,,
+2020-11-25,season,false,false,신규,tablet,미국 외,36,8,1,0,0,0,1,,
+2020-11-25,season,false,false,재방문,desktop,미국,402,106,23,18,14,12,10,900.0,13
+2020-11-25,season,false,false,재방문,desktop,미국 외,463,137,36,32,26,20,7,2199.0,26
+2020-11-25,season,false,false,재방문,desktop,미상,5,2,1,1,0,0,0,,
+2020-11-25,season,false,false,재방문,mobile,미국,236,58,14,13,11,6,1,627.0,9
+2020-11-25,season,false,false,재방문,mobile,미국 외,363,122,48,41,35,21,16,1671.0,21
+2020-11-25,season,false,false,재방문,mobile,미상,5,1,0,0,0,0,0,,
+2020-11-25,season,false,false,재방문,tablet,미국,22,10,2,1,1,1,1,61.0,1
+2020-11-25,season,false,false,재방문,tablet,미국 외,12,5,2,2,2,0,0,,
+2020-11-26,season,true,true,신규,desktop,미국,709,155,58,35,15,10,53,663.0,10
+2020-11-26,season,true,true,신규,desktop,미국 외,957,176,61,28,8,5,54,257.0,5
+2020-11-26,season,true,true,신규,desktop,미상,12,2,1,1,0,0,1,,
+2020-11-26,season,true,true,신규,mobile,미국,532,114,37,19,9,7,33,1014.0,8
+2020-11-26,season,true,true,신규,mobile,미국 외,647,119,38,21,11,7,30,610.0,7
+2020-11-26,season,true,true,신규,mobile,미상,10,0,0,0,0,0,0,,
+2020-11-26,season,true,true,신규,tablet,미국,29,8,1,0,0,0,1,,
+2020-11-26,season,true,true,신규,tablet,미국 외,33,7,3,1,1,0,3,,
+2020-11-26,season,true,true,재방문,desktop,미국,298,75,38,26,8,4,29,446.0,4
+2020-11-26,season,true,true,재방문,desktop,미국 외,394,103,39,23,12,9,28,354.0,9
+2020-11-26,season,true,true,재방문,desktop,미상,2,1,1,1,1,1,1,73.0,1
+2020-11-26,season,true,true,재방문,mobile,미국,223,55,23,15,6,6,20,555.0,6
+2020-11-26,season,true,true,재방문,mobile,미국 외,293,72,32,18,11,5,26,373.0,5
+2020-11-26,season,true,true,재방문,mobile,미상,3,2,2,1,1,1,2,49.0,1
+2020-11-26,season,true,true,재방문,tablet,미국,10,6,4,1,1,0,3,,
+2020-11-26,season,true,true,재방문,tablet,미국 외,25,6,4,1,1,1,3,55.0,1
+2020-11-27,season,true,true,신규,desktop,미국,736,155,70,39,16,9,64,831.0,10
+2020-11-27,season,true,true,신규,desktop,미국 외,879,190,63,37,14,9,59,466.0,9
+2020-11-27,season,true,true,신규,desktop,미상,11,3,0,0,0,0,0,,
+2020-11-27,season,true,true,신규,mobile,미국,518,98,39,14,7,7,37,346.0,7
+2020-11-27,season,true,true,신규,mobile,미국 외,626,150,52,28,11,10,51,791.0,11
+2020-11-27,season,true,true,신규,mobile,미상,5,0,0,0,0,0,0,,
+2020-11-27,season,true,true,신규,tablet,미국,32,10,4,3,2,0,3,,
+2020-11-27,season,true,true,신규,tablet,미국 외,38,6,1,0,0,0,1,,
+2020-11-27,season,true,true,신규,tablet,미상,1,1,0,0,0,0,0,,
+2020-11-27,season,true,true,재방문,desktop,미국,291,76,33,22,21,16,29,1421.0,16
+2020-11-27,season,true,true,재방문,desktop,미국 외,376,83,43,23,21,18,40,1273.0,18
+2020-11-27,season,true,true,재방문,desktop,미상,3,1,0,0,0,0,0,,
+2020-11-27,season,true,true,재방문,mobile,미국,212,41,17,8,7,6,15,445.0,6
+2020-11-27,season,true,true,재방문,mobile,미국 외,225,50,26,14,13,8,21,266.0,8
+2020-11-27,season,true,true,재방문,mobile,미상,3,1,1,1,1,1,1,83.0,2
+2020-11-27,season,true,true,재방문,tablet,미국,12,7,5,3,3,3,5,231.0,4
+2020-11-27,season,true,true,재방문,tablet,미국 외,9,3,2,2,2,2,2,110.0,2
+2020-11-28,season,true,true,신규,desktop,미국,638,139,61,30,12,11,58,885.0,12
+2020-11-28,season,true,true,신규,desktop,미국 외,802,185,72,31,7,5,66,449.0,5
+2020-11-28,season,true,true,신규,desktop,미상,8,2,1,0,0,0,1,,
+2020-11-28,season,true,true,신규,mobile,미국,466,118,40,20,10,8,37,357.0,8
+2020-11-28,season,true,true,신규,mobile,미국 외,517,104,32,17,10,8,31,586.0,9
+2020-11-28,season,true,true,신규,mobile,미상,4,0,0,0,0,0,0,,
+2020-11-28,season,true,true,신규,tablet,미국,21,5,3,2,0,0,3,,
+2020-11-28,season,true,true,신규,tablet,미국 외,26,3,1,1,1,1,0,14.0,1
+2020-11-28,season,true,true,신규,tablet,미상,2,0,0,0,0,0,0,,
+2020-11-28,season,true,true,재방문,desktop,미국,223,56,29,18,14,11,27,1059.0,11
+2020-11-28,season,true,true,재방문,desktop,미국 외,288,63,28,14,11,8,23,640.0,9
+2020-11-28,season,true,true,재방문,desktop,미상,4,0,0,0,0,0,0,,
+2020-11-28,season,true,true,재방문,mobile,미국,169,30,19,12,12,10,16,888.0,10
+2020-11-28,season,true,true,재방문,mobile,미국 외,197,47,21,12,12,10,19,1184.0,10
+2020-11-28,season,true,true,재방문,mobile,미상,4,1,1,1,1,1,0,30.0,1
+2020-11-28,season,true,true,재방문,tablet,미국,3,1,0,0,0,0,0,,
+2020-11-28,season,true,true,재방문,tablet,미국 외,15,3,1,1,1,1,0,0.0,1
+2020-11-29,season,true,true,신규,desktop,미국,589,133,50,18,6,4,47,104.0,4
+2020-11-29,season,true,true,신규,desktop,미국 외,752,181,69,28,12,9,66,753.0,10
+2020-11-29,season,true,true,신규,desktop,미상,10,3,1,0,0,0,1,,
+2020-11-29,season,true,true,신규,mobile,미국,428,79,26,12,8,6,25,650.0,6
+2020-11-29,season,true,true,신규,mobile,미국 외,524,114,48,22,4,3,47,299.0,5
+2020-11-29,season,true,true,신규,mobile,미상,5,1,1,0,0,0,1,,
+2020-11-29,season,true,true,신규,tablet,미국,23,6,3,2,0,0,3,,
+2020-11-29,season,true,true,신규,tablet,미국 외,22,4,1,0,0,0,1,,
+2020-11-29,season,true,true,재방문,desktop,미국,210,42,14,5,5,3,13,337.0,3
+2020-11-29,season,true,true,재방문,desktop,미국 외,302,64,29,19,15,12,27,994.0,12
+2020-11-29,season,true,true,재방문,desktop,미상,1,0,0,0,0,0,0,,
+2020-11-29,season,true,true,재방문,mobile,미국,156,29,16,6,5,4,16,153.0,4
+2020-11-29,season,true,true,재방문,mobile,미국 외,207,47,18,12,8,7,17,371.0,7
+2020-11-29,season,true,true,재방문,mobile,미상,4,1,0,0,0,0,0,,
+2020-11-29,season,true,true,재방문,tablet,미국,12,3,2,1,1,1,2,243.0,1
+2020-11-29,season,true,true,재방문,tablet,미국 외,8,2,2,2,1,1,1,34.0,1
+2020-11-30,season,true,true,신규,desktop,미국,788,209,76,40,22,20,72,1547.0,20
+2020-11-30,season,true,true,신규,desktop,미국 외,1012,271,91,42,16,10,89,877.0,10
+2020-11-30,season,true,true,신규,desktop,미상,20,3,0,0,0,0,0,,
+2020-11-30,season,true,true,신규,mobile,미국,544,126,54,31,21,17,47,978.0,18
+2020-11-30,season,true,true,신규,mobile,미국 외,665,167,52,24,17,10,50,956.0,11
+2020-11-30,season,true,true,신규,mobile,미상,6,2,2,0,0,0,2,,
+2020-11-30,season,true,true,신규,tablet,미국,37,5,2,0,0,0,2,,
+2020-11-30,season,true,true,신규,tablet,미국 외,36,6,2,1,0,0,1,,
+2020-11-30,season,true,true,신규,tablet,미상,2,0,0,0,0,0,0,,
+2020-11-30,season,true,true,재방문,desktop,미국,393,103,48,25,23,20,44,1689.0,21
+2020-11-30,season,true,true,재방문,desktop,미국 외,474,120,54,33,27,20,45,2540.0,24
+2020-11-30,season,true,true,재방문,desktop,미상,6,3,2,1,1,0,2,,
+2020-11-30,season,true,true,재방문,mobile,미국,221,60,26,17,16,14,24,1750.0,19
+2020-11-30,season,true,true,재방문,mobile,미국 외,343,107,49,25,23,14,46,1566.0,14
+2020-11-30,season,true,true,재방문,mobile,미상,5,1,0,0,0,0,0,,
+2020-11-30,season,true,true,재방문,tablet,미국,15,6,2,0,0,0,2,,
+2020-11-30,season,true,true,재방문,tablet,미국 외,16,4,2,2,2,1,1,7.0,1
+2020-12-01,season,true,true,신규,desktop,미국,875,205,78,36,13,6,73,344.0,6
+2020-12-01,season,true,true,신규,desktop,미국 외,1052,251,95,47,20,15,90,482.0,15
+2020-12-01,season,true,true,신규,desktop,미상,19,4,0,0,0,0,0,,
+2020-12-01,season,true,true,신규,mobile,미국,576,141,55,23,11,8,50,988.0,8
+2020-12-01,season,true,true,신규,mobile,미국 외,752,182,62,17,7,4,59,96.0,4
+2020-12-01,season,true,true,신규,mobile,미상,10,3,2,2,2,0,1,,
+2020-12-01,season,true,true,신규,tablet,미국,38,12,5,3,0,0,5,,
+2020-12-01,season,true,true,신규,tablet,미국 외,31,10,4,1,1,1,4,62.0,1
+2020-12-01,season,true,true,재방문,desktop,미국,422,110,52,28,25,17,45,1143.0,19
+2020-12-01,season,true,true,재방문,desktop,미국 외,532,152,64,32,29,20,58,1251.0,21
+2020-12-01,season,true,true,재방문,desktop,미상,2,0,0,0,0,0,0,,
+2020-12-01,season,true,true,재방문,mobile,미국,252,71,31,17,15,11,25,413.0,12
+2020-12-01,season,true,true,재방문,mobile,미국 외,381,119,56,23,19,16,48,1342.0,18
+2020-12-01,season,true,true,재방문,mobile,미상,3,2,1,1,1,1,1,52.0,1
+2020-12-01,season,true,true,재방문,tablet,미국,16,1,1,0,0,0,1,,
+2020-12-01,season,true,true,재방문,tablet,미국 외,22,6,1,1,1,0,1,,
+2020-12-02,season,true,true,신규,desktop,미국,825,207,63,25,10,6,60,229.0,6
+2020-12-02,season,true,true,신규,desktop,미국 외,1024,263,86,32,15,10,82,419.0,10
+2020-12-02,season,true,true,신규,desktop,미상,14,2,0,0,0,0,0,,
+2020-12-02,season,true,true,신규,mobile,미국,523,125,39,23,8,5,38,774.0,5
+2020-12-02,season,true,true,신규,mobile,미국 외,740,164,59,30,7,5,57,234.0,5
+2020-12-02,season,true,true,신규,mobile,미상,7,1,0,0,0,0,0,,
+2020-12-02,season,true,true,신규,tablet,미국,31,10,3,0,0,0,3,,
+2020-12-02,season,true,true,신규,tablet,미국 외,52,10,2,1,0,0,2,,
+2020-12-02,season,true,true,재방문,desktop,미국,435,114,44,28,25,14,37,850.0,14
+2020-12-02,season,true,true,재방문,desktop,미국 외,510,147,61,35,22,15,54,937.0,17
+2020-12-02,season,true,true,재방문,desktop,미상,5,1,0,0,0,0,0,,
+2020-12-02,season,true,true,재방문,mobile,미국,253,84,33,15,10,8,28,571.0,9
+2020-12-02,season,true,true,재방문,mobile,미국 외,342,81,29,17,13,10,29,1009.0,13
+2020-12-02,season,true,true,재방문,mobile,미상,5,0,0,0,0,0,0,,
+2020-12-02,season,true,true,재방문,tablet,미국,16,5,0,0,0,0,0,,
+2020-12-02,season,true,true,재방문,tablet,미국 외,19,4,3,3,3,3,2,138.0,3
+2020-12-03,season,true,true,신규,desktop,미국,952,252,76,31,16,12,70,606.0,12
+2020-12-03,season,true,true,신규,desktop,미국 외,1165,282,79,39,15,9,71,354.0,9
+2020-12-03,season,true,true,신규,desktop,미상,21,5,1,0,0,0,1,,
+2020-12-03,season,true,true,신규,mobile,미국,595,143,44,23,5,4,42,180.0,4
+2020-12-03,season,true,true,신규,mobile,미국 외,725,192,70,36,13,6,65,513.0,6
+2020-12-03,season,true,true,신규,mobile,미상,6,2,1,1,0,0,0,,
+2020-12-03,season,true,true,신규,tablet,미국,31,7,4,3,1,1,4,13.0,1
+2020-12-03,season,true,true,신규,tablet,미국 외,50,18,8,2,1,1,7,28.0,1
+2020-12-03,season,true,true,재방문,desktop,미국,413,114,48,24,19,13,38,532.0,13
+2020-12-03,season,true,true,재방문,desktop,미국 외,510,137,54,35,28,21,41,1198.0,22
+2020-12-03,season,true,true,재방문,desktop,미상,11,3,2,2,2,2,2,54.0,2
+2020-12-03,season,true,true,재방문,mobile,미국,311,81,26,11,7,5,25,196.0,5
+2020-12-03,season,true,true,재방문,mobile,미국 외,352,107,38,21,15,11,34,610.0,13
+2020-12-03,season,true,true,재방문,mobile,미상,2,2,1,0,0,0,1,,
+2020-12-03,season,true,true,재방문,tablet,미국,18,8,2,1,1,1,2,0.0,1
+2020-12-03,season,true,true,재방문,tablet,미국 외,20,2,0,0,0,0,0,,
+2020-12-04,season,true,true,신규,desktop,미국,830,191,64,31,13,11,53,610.0,11
+2020-12-04,season,true,true,신규,desktop,미국 외,1092,273,76,29,12,9,74,450.0,11
+2020-12-04,season,true,true,신규,desktop,미상,19,7,1,1,0,0,1,,
+2020-12-04,season,true,true,신규,mobile,미국,547,127,43,16,7,4,41,138.0,4
+2020-12-04,season,true,true,신규,mobile,미국 외,706,165,54,26,9,8,49,390.0,8
+2020-12-04,season,true,true,신규,mobile,미상,6,2,0,0,0,0,0,,
+2020-12-04,season,true,true,신규,tablet,미국,34,5,0,0,0,0,0,,
+2020-12-04,season,true,true,신규,tablet,미국 외,45,11,3,0,0,0,3,,
+2020-12-04,season,true,true,재방문,desktop,미국,367,94,36,20,17,12,33,1639.0,15
+2020-12-04,season,true,true,재방문,desktop,미국 외,420,135,57,29,22,14,47,1182.0,16
+2020-12-04,season,true,true,재방문,desktop,미상,6,1,0,0,0,0,0,,
+2020-12-04,season,true,true,재방문,mobile,미국,258,73,30,17,15,10,27,716.0,12
+2020-12-04,season,true,true,재방문,mobile,미국 외,355,104,54,26,21,15,50,1183.0,15
+2020-12-04,season,true,true,재방문,mobile,미상,4,1,1,1,1,1,1,33.0,1
+2020-12-04,season,true,true,재방문,tablet,미국,12,2,1,0,0,0,1,,
+2020-12-04,season,true,true,재방문,tablet,미국 외,13,3,3,2,2,2,3,108.0,2
+2020-12-05,season,true,true,신규,desktop,미국,632,143,58,32,8,6,58,796.0,6
+2020-12-05,season,true,true,신규,desktop,미국 외,810,182,64,29,12,8,57,735.0,8
+2020-12-05,season,true,true,신규,desktop,미상,9,2,1,0,0,0,1,,
+2020-12-05,season,true,true,신규,mobile,미국,436,101,33,16,7,6,32,590.0,7
+2020-12-05,season,true,true,신규,mobile,미국 외,571,134,43,27,14,10,39,712.0,12
+2020-12-05,season,true,true,신규,mobile,미상,15,4,1,0,0,0,1,,
+2020-12-05,season,true,true,신규,tablet,미국,16,5,1,0,0,0,1,,
+2020-12-05,season,true,true,신규,tablet,미국 외,29,8,5,2,1,1,4,50.0,1
+2020-12-05,season,true,true,신규,tablet,미상,1,0,0,0,0,0,0,,
+2020-12-05,season,true,true,재방문,desktop,미국,229,73,38,19,18,11,33,920.0,15
+2020-12-05,season,true,true,재방문,desktop,미국 외,319,73,39,22,18,17,36,1175.0,18
+2020-12-05,season,true,true,재방문,desktop,미상,6,3,3,2,2,0,2,,
+2020-12-05,season,true,true,재방문,mobile,미국,186,39,10,7,6,5,5,314.0,5
+2020-12-05,season,true,true,재방문,mobile,미국 외,222,54,25,13,11,11,21,887.0,12
+2020-12-05,season,true,true,재방문,mobile,미상,1,0,0,0,0,0,0,,
+2020-12-05,season,true,true,재방문,tablet,미국,11,2,2,1,0,0,2,,
+2020-12-05,season,true,true,재방문,tablet,미국 외,4,2,2,2,2,1,2,71.0,1
+2020-12-05,season,true,true,재방문,tablet,미상,1,1,1,0,0,0,1,,
+2020-12-06,season,true,true,신규,desktop,미국,611,126,42,23,6,5,36,383.0,6
+2020-12-06,season,true,true,신규,desktop,미국 외,755,182,69,34,12,6,65,397.0,7
+2020-12-06,season,true,true,신규,desktop,미상,11,3,2,0,0,0,2,,
+2020-12-06,season,true,true,신규,mobile,미국,438,108,43,23,7,4,39,102.0,4
+2020-12-06,season,true,true,신규,mobile,미국 외,540,118,34,14,3,3,33,191.0,3
+2020-12-06,season,true,true,신규,mobile,미상,5,1,1,0,0,0,1,,
+2020-12-06,season,true,true,신규,tablet,미국,30,8,2,1,1,1,2,30.0,1
+2020-12-06,season,true,true,신규,tablet,미국 외,32,8,3,0,0,0,3,,
+2020-12-06,season,true,true,신규,tablet,미상,1,0,0,0,0,0,0,,
+2020-12-06,season,true,true,재방문,desktop,미국,219,52,23,12,10,7,19,576.0,7
+2020-12-06,season,true,true,재방문,desktop,미국 외,267,73,30,14,9,5,26,443.0,5
+2020-12-06,season,true,true,재방문,desktop,미상,9,1,0,0,0,0,0,,
+2020-12-06,season,true,true,재방문,mobile,미국,165,33,17,7,5,3,15,187.0,3
+2020-12-06,season,true,true,재방문,mobile,미국 외,223,53,19,11,8,6,16,169.0,6
+2020-12-06,season,true,true,재방문,tablet,미국,6,1,0,0,0,0,0,,
+2020-12-06,season,true,true,재방문,tablet,미국 외,15,2,1,1,1,1,1,20.0,1
+2020-12-07,season,true,true,신규,desktop,미국,951,185,56,25,8,7,51,823.0,8
+2020-12-07,season,true,true,신규,desktop,미국 외,1217,275,92,38,14,8,85,871.0,8
+2020-12-07,season,true,true,신규,desktop,미상,19,4,0,0,0,0,0,,
+2020-12-07,season,true,true,신규,mobile,미국,655,123,38,12,5,3,35,103.0,3
+2020-12-07,season,true,true,신규,mobile,미국 외,835,169,51,26,13,10,47,655.0,10
+2020-12-07,season,true,true,신규,mobile,미상,17,4,3,1,0,0,3,,
+2020-12-07,season,true,true,신규,tablet,미국,32,5,1,0,0,0,1,,
+2020-12-07,season,true,true,신규,tablet,미국 외,46,8,4,2,1,1,4,46.0,1
+2020-12-07,season,true,true,재방문,desktop,미국,427,112,45,26,21,19,30,2807.0,23
+2020-12-07,season,true,true,재방문,desktop,미국 외,560,155,68,35,28,21,52,1901.0,28
+2020-12-07,season,true,true,재방문,desktop,미상,12,3,0,0,0,0,0,,
+2020-12-07,season,true,true,재방문,mobile,미국,262,74,28,13,9,8,23,606.0,12
+2020-12-07,season,true,true,재방문,mobile,미국 외,385,105,45,24,18,16,38,837.0,17
+2020-12-07,season,true,true,재방문,mobile,미상,9,2,1,1,1,1,1,86.0,1
+2020-12-07,season,true,true,재방문,tablet,미국,10,1,1,1,0,0,1,,
+2020-12-07,season,true,true,재방문,tablet,미국 외,14,2,0,0,0,0,0,,
+2020-12-08,season,true,true,신규,desktop,미국,1418,223,75,39,15,11,70,519.0,14
+2020-12-08,season,true,true,신규,desktop,미국 외,1791,302,92,40,20,12,86,729.0,12
+2020-12-08,season,true,true,신규,desktop,미상,30,7,2,1,0,0,2,,
+2020-12-08,season,true,true,신규,mobile,미국,936,153,46,20,8,7,43,277.0,7
+2020-12-08,season,true,true,신규,mobile,미국 외,1201,204,58,25,9,4,52,174.0,4
+2020-12-08,season,true,true,신규,mobile,미상,14,3,0,0,0,0,0,,
+2020-12-08,season,true,true,신규,tablet,미국,52,5,2,1,0,0,2,,
+2020-12-08,season,true,true,신규,tablet,미국 외,73,11,7,4,3,2,7,53.0,2
+2020-12-08,season,true,true,재방문,desktop,미국,507,140,53,28,21,17,47,1219.0,19
+2020-12-08,season,true,true,재방문,desktop,미국 외,677,194,85,48,37,23,67,1882.0,28
+2020-12-08,season,true,true,재방문,desktop,미상,11,2,1,0,0,0,1,,
+2020-12-08,season,true,true,재방문,mobile,미국,334,73,36,18,13,9,31,1598.0,9
+2020-12-08,season,true,true,재방문,mobile,미국 외,465,120,63,39,32,21,54,1384.0,21
+2020-12-08,season,true,true,재방문,mobile,미상,3,2,0,0,0,0,0,,
+2020-12-08,season,true,true,재방문,tablet,미국,28,6,5,2,2,1,5,362.0,1
+2020-12-08,season,true,true,재방문,tablet,미국 외,22,5,1,1,0,0,0,,
+2020-12-09,season,true,true,신규,desktop,미국,1154,234,77,35,20,14,68,1315.0,14
+2020-12-09,season,true,true,신규,desktop,미국 외,1453,243,81,40,19,16,76,1546.0,17
+2020-12-09,season,true,true,신규,desktop,미상,18,2,0,0,0,0,0,,
+2020-12-09,season,true,true,신규,mobile,미국,808,144,58,21,11,9,54,815.0,9
+2020-12-09,season,true,true,신규,mobile,미국 외,926,162,49,25,13,11,45,761.0,11
+2020-12-09,season,true,true,신규,mobile,미상,8,2,0,0,0,0,0,,
+2020-12-09,season,true,true,신규,tablet,미국,49,9,3,1,0,0,3,,
+2020-12-09,season,true,true,신규,tablet,미국 외,49,10,3,1,0,0,3,,
+2020-12-09,season,true,true,재방문,desktop,미국,429,119,56,33,31,24,52,1842.0,26
+2020-12-09,season,true,true,재방문,desktop,미국 외,591,157,66,47,42,30,51,1748.0,40
+2020-12-09,season,true,true,재방문,desktop,미상,7,2,2,1,1,0,2,,
+2020-12-09,season,true,true,재방문,mobile,미국,349,85,38,23,21,11,33,743.0,11
+2020-12-09,season,true,true,재방문,mobile,미국 외,373,95,38,25,21,14,31,1584.0,16
+2020-12-09,season,true,true,재방문,mobile,미상,8,2,0,0,0,0,0,,
+2020-12-09,season,true,true,재방문,tablet,미국,27,5,3,2,2,2,2,119.0,2
+2020-12-09,season,true,true,재방문,tablet,미국 외,33,5,4,4,4,2,4,148.0,2
+2020-12-10,season,true,true,신규,desktop,미국,1114,233,78,41,18,13,74,690.0,13
+2020-12-10,season,true,true,신규,desktop,미국 외,1346,289,99,45,20,14,90,1157.0,14
+2020-12-10,season,true,true,신규,desktop,미상,23,5,0,0,0,0,0,,
+2020-12-10,season,true,true,신규,mobile,미국,722,157,58,30,13,9,57,460.0,10
+2020-12-10,season,true,true,신규,mobile,미국 외,889,184,55,25,9,7,49,549.0,7
+2020-12-10,season,true,true,신규,mobile,미상,15,1,0,0,0,0,0,,
+2020-12-10,season,true,true,신규,tablet,미국,34,5,0,0,0,0,0,,
+2020-12-10,season,true,true,신규,tablet,미국 외,56,10,3,3,3,2,1,56.0,2
+2020-12-10,season,true,true,신규,tablet,미상,2,0,0,0,0,0,0,,
+2020-12-10,season,true,true,재방문,desktop,미국,465,149,63,34,29,22,54,968.0,22
+2020-12-10,season,true,true,재방문,desktop,미국 외,570,171,72,36,34,27,60,2666.0,33
+2020-12-10,season,true,true,재방문,desktop,미상,10,3,1,0,0,0,1,,
+2020-12-10,season,true,true,재방문,mobile,미국,303,85,33,23,21,14,23,1410.0,18
+2020-12-10,season,true,true,재방문,mobile,미국 외,403,124,52,29,27,21,45,2680.0,24
+2020-12-10,season,true,true,재방문,mobile,미상,4,1,1,1,1,1,0,199.0,1
+2020-12-10,season,true,true,재방문,tablet,미국,14,1,0,0,0,0,0,,
+2020-12-10,season,true,true,재방문,tablet,미국 외,23,5,2,0,0,0,2,,
+2020-12-11,season,true,true,신규,desktop,미국,992,181,50,28,13,12,47,600.0,13
+2020-12-11,season,true,true,신규,desktop,미국 외,1298,260,72,38,20,16,67,861.0,16
+2020-12-11,season,true,true,신규,desktop,미상,24,6,1,1,0,0,1,,
+2020-12-11,season,true,true,신규,mobile,미국,694,146,47,24,12,10,42,927.0,10
+2020-12-11,season,true,true,신규,mobile,미국 외,864,156,49,22,10,5,46,167.0,5
+2020-12-11,season,true,true,신규,mobile,미상,14,3,3,1,0,0,3,,
+2020-12-11,season,true,true,신규,tablet,미국,41,9,2,0,0,0,2,,
+2020-12-11,season,true,true,신규,tablet,미국 외,46,7,3,1,0,0,2,,
+2020-12-11,season,true,true,신규,tablet,미상,1,0,0,0,0,0,0,,
+2020-12-11,season,true,true,재방문,desktop,미국,465,158,71,36,30,24,64,1235.0,26
+2020-12-11,season,true,true,재방문,desktop,미국 외,488,164,78,45,36,33,64,2969.0,35
+2020-12-11,season,true,true,재방문,desktop,미상,13,4,1,1,1,0,1,,
+2020-12-11,season,true,true,재방문,mobile,미국,263,76,41,24,21,16,35,1480.0,18
+2020-12-11,season,true,true,재방문,mobile,미국 외,365,115,56,36,33,28,49,1834.0,32
+2020-12-11,season,true,true,재방문,mobile,미상,5,0,0,0,0,0,0,,
+2020-12-11,season,true,true,재방문,tablet,미국,11,3,2,1,1,0,2,,
+2020-12-11,season,true,true,재방문,tablet,미국 외,22,4,4,2,2,1,4,56.0,1
+2020-12-11,season,true,true,재방문,tablet,미상,1,0,0,0,0,0,0,,
+2020-12-12,season,true,true,신규,desktop,미국,799,143,50,22,10,9,49,561.0,9
+2020-12-12,season,true,true,신규,desktop,미국 외,1060,206,72,41,24,17,65,1133.0,18
+2020-12-12,season,true,true,신규,desktop,미상,8,1,0,0,0,0,0,,
+2020-12-12,season,true,true,신규,mobile,미국,553,100,42,24,8,8,40,405.0,9
+2020-12-12,season,true,true,신규,mobile,미국 외,661,133,44,21,7,7,44,354.0,7
+2020-12-12,season,true,true,신규,mobile,미상,13,5,1,0,0,0,1,,
+2020-12-12,season,true,true,신규,tablet,미국,36,7,0,0,0,0,0,,
+2020-12-12,season,true,true,신규,tablet,미국 외,30,2,0,0,0,0,0,,
+2020-12-12,season,true,true,신규,tablet,미상,1,0,0,0,0,0,0,,
+2020-12-12,season,true,true,재방문,desktop,미국,245,72,37,27,23,21,25,1236.0,22
+2020-12-12,season,true,true,재방문,desktop,미국 외,341,107,51,30,25,20,44,1433.0,23
+2020-12-12,season,true,true,재방문,desktop,미상,4,1,0,0,0,0,0,,
+2020-12-12,season,true,true,재방문,mobile,미국,167,50,25,14,12,9,23,598.0,9
+2020-12-12,season,true,true,재방문,mobile,미국 외,187,47,23,12,11,8,21,564.0,9
+2020-12-12,season,true,true,재방문,mobile,미상,8,4,0,0,0,0,0,,
+2020-12-12,season,true,true,재방문,tablet,미국,8,3,1,1,1,1,1,0.0,1
+2020-12-12,season,true,true,재방문,tablet,미국 외,14,2,0,0,0,0,0,,
+2020-12-13,season,true,true,신규,desktop,미국,691,133,46,24,7,6,46,278.0,6
+2020-12-13,season,true,true,신규,desktop,미국 외,934,155,63,26,14,8,59,554.0,8
+2020-12-13,season,true,true,신규,desktop,미상,22,8,3,1,0,0,3,,
+2020-12-13,season,true,true,신규,mobile,미국,500,101,35,21,7,6,32,512.0,7
+2020-12-13,season,true,true,신규,mobile,미국 외,675,122,38,19,7,6,38,215.0,6
+2020-12-13,season,true,true,신규,mobile,미상,8,1,0,0,0,0,0,,
+2020-12-13,season,true,true,신규,tablet,미국,24,2,0,0,0,0,0,,
+2020-12-13,season,true,true,신규,tablet,미국 외,35,4,2,1,0,0,2,,
+2020-12-13,season,true,true,신규,tablet,미상,1,1,1,1,0,0,1,,
+2020-12-13,season,true,true,재방문,desktop,미국,184,46,19,11,10,10,14,1354.0,16
+2020-12-13,season,true,true,재방문,desktop,미국 외,304,78,31,13,11,11,26,697.0,12
+2020-12-13,season,true,true,재방문,desktop,미상,4,3,1,0,0,0,1,,
+2020-12-13,season,true,true,재방문,mobile,미국,123,30,18,8,7,7,17,334.0,10
+2020-12-13,season,true,true,재방문,mobile,미국 외,172,35,18,11,10,9,17,477.0,9
+2020-12-13,season,true,true,재방문,mobile,미상,6,2,0,0,0,0,0,,
+2020-12-13,season,true,true,재방문,tablet,미국,4,0,0,0,0,0,0,,
+2020-12-13,season,true,true,재방문,tablet,미국 외,12,2,0,0,0,0,0,,
+2020-12-14,season,true,true,신규,desktop,미국,930,180,62,26,12,8,61,248.0,8
+2020-12-14,season,true,true,신규,desktop,미국 외,1200,228,77,30,13,9,70,1070.0,9
+2020-12-14,season,true,true,신규,desktop,미상,20,3,0,0,0,0,0,,
+2020-12-14,season,true,true,신규,mobile,미국,660,119,46,18,10,7,41,362.0,7
+2020-12-14,season,true,true,신규,mobile,미국 외,816,146,54,24,12,8,53,504.0,8
+2020-12-14,season,true,true,신규,mobile,미상,11,1,0,0,0,0,0,,
+2020-12-14,season,true,true,신규,tablet,미국,36,8,1,1,1,1,1,105.0,1
+2020-12-14,season,true,true,신규,tablet,미국 외,55,7,4,1,0,0,4,,
+2020-12-14,season,true,true,신규,tablet,미상,2,1,0,0,0,0,0,,
+2020-12-14,season,true,true,재방문,desktop,미국,339,94,39,20,18,11,34,1373.0,11
+2020-12-14,season,true,true,재방문,desktop,미국 외,446,118,48,19,16,11,43,2086.0,11
+2020-12-14,season,true,true,재방문,desktop,미상,6,2,1,0,0,0,1,,
+2020-12-14,season,true,true,재방문,mobile,미국,219,67,36,20,16,16,28,1728.0,26
+2020-12-14,season,true,true,재방문,mobile,미국 외,315,91,45,26,20,14,39,983.0,15
+2020-12-14,season,true,true,재방문,mobile,미상,5,1,1,1,1,1,1,12.0,1
+2020-12-14,season,true,true,재방문,tablet,미국,26,2,2,1,0,0,2,,
+2020-12-14,season,true,true,재방문,tablet,미국 외,12,2,1,0,0,0,1,,
+2020-12-15,season,false,true,신규,desktop,미국,1061,180,53,14,10,6,48,374.0,6
+2020-12-15,season,false,true,신규,desktop,미국 외,1285,251,71,24,13,11,64,601.0,11
+2020-12-15,season,false,true,신규,desktop,미상,18,2,0,0,0,0,0,,
+2020-12-15,season,false,true,신규,mobile,미국,678,141,53,14,11,7,53,417.0,7
+2020-12-15,season,false,true,신규,mobile,미국 외,888,170,40,16,9,7,33,235.0,9
+2020-12-15,season,false,true,신규,mobile,미상,17,2,1,1,1,1,1,0.0,1
+2020-12-15,season,false,true,신규,tablet,미국,41,7,3,2,0,0,3,,
+2020-12-15,season,false,true,신규,tablet,미국 외,50,10,4,1,0,0,4,,
+2020-12-15,season,false,true,신규,tablet,미상,1,0,0,0,0,0,0,,
+2020-12-15,season,false,true,재방문,desktop,미국,443,139,57,34,29,26,48,2299.0,27
+2020-12-15,season,false,true,재방문,desktop,미국 외,541,148,72,38,33,27,65,3606.0,41
+2020-12-15,season,false,true,재방문,desktop,미상,6,1,0,0,0,0,0,,
+2020-12-15,season,false,true,재방문,mobile,미국,308,76,32,13,12,11,26,884.0,14
+2020-12-15,season,false,true,재방문,mobile,미국 외,366,114,65,34,28,21,57,1680.0,21
+2020-12-15,season,false,true,재방문,mobile,미상,6,1,1,1,1,1,1,24.0,1
+2020-12-15,season,false,true,재방문,tablet,미국,11,4,2,0,0,0,2,,
+2020-12-15,season,false,true,재방문,tablet,미국 외,20,5,3,1,1,1,2,32.0,1
+2020-12-15,season,false,true,재방문,tablet,미상,1,1,0,0,0,0,0,,
+2020-12-16,season,false,true,신규,desktop,미국,951,191,41,13,10,8,38,893.0,8
+2020-12-16,season,false,true,신규,desktop,미국 외,1281,224,47,17,15,13,43,800.0,13
+2020-12-16,season,false,true,신규,desktop,미상,25,3,2,0,0,0,2,,
+2020-12-16,season,false,true,신규,mobile,미국,689,120,29,14,10,8,24,386.0,8
+2020-12-16,season,false,true,신규,mobile,미국 외,839,137,32,13,11,9,28,612.0,9
+2020-12-16,season,false,true,신규,mobile,미상,12,1,0,0,0,0,0,,
+2020-12-16,season,false,true,신규,tablet,미국,38,4,2,1,1,1,2,60.0,1
+2020-12-16,season,false,true,신규,tablet,미국 외,44,7,1,1,0,0,1,,
+2020-12-16,season,false,true,신규,tablet,미상,2,0,0,0,0,0,0,,
+2020-12-16,season,false,true,재방문,desktop,미국,427,123,61,35,32,23,51,3344.0,39
+2020-12-16,season,false,true,재방문,desktop,미국 외,552,178,73,39,34,22,61,2047.0,23
+2020-12-16,season,false,true,재방문,desktop,미상,12,4,1,1,1,1,0,32.0,2
+2020-12-16,season,false,true,재방문,mobile,미국,275,82,45,22,20,12,36,1057.0,17
+2020-12-16,season,false,true,재방문,mobile,미국 외,345,103,46,23,23,16,44,1375.0,18
+2020-12-16,season,false,true,재방문,mobile,미상,3,1,1,1,1,1,0,141.0,1
+2020-12-16,season,false,true,재방문,tablet,미국,9,4,2,1,1,0,2,,
+2020-12-16,season,false,true,재방문,tablet,미국 외,24,10,2,2,2,1,2,100.0,1
+2020-12-17,season,false,true,신규,desktop,미국,966,181,50,15,10,8,47,333.0,8
+2020-12-17,season,false,true,신규,desktop,미국 외,1241,245,64,19,16,9,58,289.0,9
+2020-12-17,season,false,true,신규,desktop,미상,19,5,0,0,0,0,0,,
+2020-12-17,season,false,true,신규,mobile,미국,707,147,34,11,9,5,30,264.0,5
+2020-12-17,season,false,true,신규,mobile,미국 외,844,183,44,17,10,8,41,576.0,8
+2020-12-17,season,false,true,신규,mobile,미상,15,2,2,0,0,0,2,,
+2020-12-17,season,false,true,신규,tablet,미국,32,4,2,2,1,1,2,15.0,1
+2020-12-17,season,false,true,신규,tablet,미국 외,41,7,1,0,0,0,1,,
+2020-12-17,season,false,true,신규,tablet,미상,2,0,0,0,0,0,0,,
+2020-12-17,season,false,true,재방문,desktop,미국,393,124,52,27,22,19,45,1452.0,36
+2020-12-17,season,false,true,재방문,desktop,미국 외,465,149,55,28,22,17,48,934.0,18
+2020-12-17,season,false,true,재방문,desktop,미상,16,8,3,2,1,1,2,37.0,1
+2020-12-17,season,false,true,재방문,mobile,미국,270,92,37,16,15,11,32,1528.0,16
+2020-12-17,season,false,true,재방문,mobile,미국 외,309,98,41,20,17,15,31,1355.0,25
+2020-12-17,season,false,true,재방문,mobile,미상,2,1,0,0,0,0,0,,
+2020-12-17,season,false,true,재방문,tablet,미국,12,2,2,0,0,0,2,,
+2020-12-17,season,false,true,재방문,tablet,미국 외,11,5,1,0,0,0,1,,
+2020-12-18,season,false,true,신규,desktop,미국,913,197,51,17,13,8,44,470.0,8
+2020-12-18,season,false,true,신규,desktop,미국 외,1145,229,57,20,16,10,55,860.0,11
+2020-12-18,season,false,true,신규,desktop,미상,15,3,0,0,0,0,0,,
+2020-12-18,season,false,true,신규,mobile,미국,603,123,31,14,8,6,27,448.0,6
+2020-12-18,season,false,true,신규,mobile,미국 외,807,146,44,14,10,4,42,201.0,4
+2020-12-18,season,false,true,신규,mobile,미상,14,1,0,0,0,0,0,,
+2020-12-18,season,false,true,신규,tablet,미국,30,8,4,1,0,0,4,,
+2020-12-18,season,false,true,신규,tablet,미국 외,54,4,0,0,0,0,0,,
+2020-12-18,season,false,true,신규,tablet,미상,1,0,0,0,0,0,0,,
+2020-12-18,season,false,true,재방문,desktop,미국,323,90,45,22,18,11,36,1229.0,26
+2020-12-18,season,false,true,재방문,desktop,미국 외,360,108,54,28,24,19,44,1587.0,21
+2020-12-18,season,false,true,재방문,desktop,미상,4,0,0,0,0,0,0,,
+2020-12-18,season,false,true,재방문,mobile,미국,242,71,38,12,11,7,34,940.0,15
+2020-12-18,season,false,true,재방문,mobile,미국 외,286,79,37,22,13,12,33,912.0,13
+2020-12-18,season,false,true,재방문,mobile,미상,2,0,0,0,0,0,0,,
+2020-12-18,season,false,true,재방문,tablet,미국,10,2,1,1,0,0,0,,
+2020-12-18,season,false,true,재방문,tablet,미국 외,14,4,2,2,2,1,1,79.0,1
+2020-12-18,season,false,true,재방문,tablet,미상,1,0,0,0,0,0,0,,
+2020-12-19,holiday,false,true,신규,desktop,미국,705,118,29,14,4,3,24,70.0,3
+2020-12-19,holiday,false,true,신규,desktop,미국 외,901,179,42,12,7,4,39,281.0,6
+2020-12-19,holiday,false,true,신규,desktop,미상,11,2,0,0,0,0,0,,
+2020-12-19,holiday,false,true,신규,mobile,미국,462,89,18,4,1,1,17,44.0,1
+2020-12-19,holiday,false,true,신규,mobile,미국 외,652,122,33,13,7,5,29,157.0,5
+2020-12-19,holiday,false,true,신규,mobile,미상,7,0,0,0,0,0,0,,
+2020-12-19,holiday,false,true,신규,tablet,미국,24,3,0,0,0,0,0,,
+2020-12-19,holiday,false,true,신규,tablet,미국 외,30,5,1,1,0,0,1,,
+2020-12-19,holiday,false,true,재방문,desktop,미국,166,41,13,7,4,4,11,169.0,4
+2020-12-19,holiday,false,true,재방문,desktop,미국 외,242,63,26,18,15,11,21,577.0,16
+2020-12-19,holiday,false,true,재방문,desktop,미상,6,2,0,0,0,0,0,,
+2020-12-19,holiday,false,true,재방문,mobile,미국,156,49,20,9,6,4,19,558.0,7
+2020-12-19,holiday,false,true,재방문,mobile,미국 외,204,51,25,12,8,7,23,588.0,8
+2020-12-19,holiday,false,true,재방문,mobile,미상,3,1,0,0,0,0,0,,
+2020-12-19,holiday,false,true,재방문,tablet,미국,9,3,0,0,0,0,0,,
+2020-12-19,holiday,false,true,재방문,tablet,미국 외,9,1,0,0,0,0,0,,
+2020-12-20,holiday,false,true,신규,desktop,미국,717,119,25,6,4,2,23,98.0,2
+2020-12-20,holiday,false,true,신규,desktop,미국 외,807,127,29,10,7,4,26,482.0,5
+2020-12-20,holiday,false,true,신규,desktop,미상,18,4,1,0,0,0,1,,
+2020-12-20,holiday,false,true,신규,mobile,미국,438,74,17,8,5,4,15,149.0,4
+2020-12-20,holiday,false,true,신규,mobile,미국 외,560,74,15,5,4,1,15,91.0,1
+2020-12-20,holiday,false,true,신규,mobile,미상,5,2,0,0,0,0,0,,
+2020-12-20,holiday,false,true,신규,tablet,미국,21,4,0,0,0,0,0,,
+2020-12-20,holiday,false,true,신규,tablet,미국 외,29,3,1,0,0,0,1,,
+2020-12-20,holiday,false,true,재방문,desktop,미국,183,42,16,9,5,2,15,359.0,2
+2020-12-20,holiday,false,true,재방문,desktop,미국 외,222,48,19,9,4,2,16,74.0,2
+2020-12-20,holiday,false,true,재방문,desktop,미상,2,0,0,0,0,0,0,,
+2020-12-20,holiday,false,true,재방문,mobile,미국,130,34,10,1,1,1,10,100.0,1
+2020-12-20,holiday,false,true,재방문,mobile,미국 외,141,25,7,4,3,2,4,46.0,2
+2020-12-20,holiday,false,true,재방문,mobile,미상,1,0,0,0,0,0,0,,
+2020-12-20,holiday,false,true,재방문,tablet,미국,6,0,0,0,0,0,0,,
+2020-12-20,holiday,false,true,재방문,tablet,미국 외,8,2,1,0,0,0,1,,
+2020-12-21,holiday,false,true,신규,desktop,미국,727,132,28,7,4,4,26,97.0,4
+2020-12-21,holiday,false,true,신규,desktop,미국 외,978,174,39,13,9,9,35,442.0,9
+2020-12-21,holiday,false,true,신규,desktop,미상,19,5,0,0,0,0,0,,
+2020-12-21,holiday,false,true,신규,mobile,미국,523,104,21,8,5,4,19,307.0,4
+2020-12-21,holiday,false,true,신규,mobile,미국 외,652,125,28,14,9,7,25,326.0,11
+2020-12-21,holiday,false,true,신규,mobile,미상,7,2,0,0,0,0,0,,
+2020-12-21,holiday,false,true,신규,tablet,미국,33,5,2,1,0,0,1,,
+2020-12-21,holiday,false,true,신규,tablet,미국 외,45,7,1,0,0,0,1,,
+2020-12-21,holiday,false,true,신규,tablet,미상,1,0,0,0,0,0,0,,
+2020-12-21,holiday,false,true,재방문,desktop,미국,265,77,24,14,10,8,19,409.0,8
+2020-12-21,holiday,false,true,재방문,desktop,미국 외,323,89,43,17,9,8,36,1482.0,8
+2020-12-21,holiday,false,true,재방문,desktop,미상,3,0,0,0,0,0,0,,
+2020-12-21,holiday,false,true,재방문,mobile,미국,193,54,25,9,8,5,23,182.0,5
+2020-12-21,holiday,false,true,재방문,mobile,미국 외,213,39,13,1,1,1,12,58.0,1
+2020-12-21,holiday,false,true,재방문,mobile,미상,3,1,0,0,0,0,0,,
+2020-12-21,holiday,false,true,재방문,tablet,미국,7,2,1,1,1,1,0,86.0,1
+2020-12-21,holiday,false,true,재방문,tablet,미국 외,14,7,4,4,4,3,4,117.0,3
+2020-12-22,holiday,false,true,신규,desktop,미국,692,145,27,8,2,1,23,48.0,1
+2020-12-22,holiday,false,true,신규,desktop,미국 외,875,188,47,18,12,8,45,550.0,8
+2020-12-22,holiday,false,true,신규,desktop,미상,15,6,2,1,1,0,2,,
+2020-12-22,holiday,false,true,신규,mobile,미국,501,105,26,6,3,3,26,61.0,3
+2020-12-22,holiday,false,true,신규,mobile,미국 외,603,135,32,9,7,4,28,153.0,4
+2020-12-22,holiday,false,true,신규,mobile,미상,11,3,1,0,0,0,1,,
+2020-12-22,holiday,false,true,신규,tablet,미국,28,6,1,1,0,0,0,,
+2020-12-22,holiday,false,true,신규,tablet,미국 외,28,10,2,2,2,0,2,,
+2020-12-22,holiday,false,true,재방문,desktop,미국,271,75,21,10,8,8,17,395.0,8
+2020-12-22,holiday,false,true,재방문,desktop,미국 외,326,88,33,19,16,15,28,858.0,17
+2020-12-22,holiday,false,true,재방문,mobile,미국,202,64,22,10,8,8,17,386.0,8
+2020-12-22,holiday,false,true,재방문,mobile,미국 외,255,79,29,11,10,7,27,455.0,7
+2020-12-22,holiday,false,true,재방문,mobile,미상,2,0,0,0,0,0,0,,
+2020-12-22,holiday,false,true,재방문,tablet,미국,13,3,0,0,0,0,0,,
+2020-12-22,holiday,false,true,재방문,tablet,미국 외,16,5,3,1,1,1,3,42.0,1
+2020-12-23,holiday,false,true,신규,desktop,미국,635,113,18,4,3,2,18,172.0,2
+2020-12-23,holiday,false,true,신규,desktop,미국 외,804,168,44,11,6,4,43,200.0,5
+2020-12-23,holiday,false,true,신규,desktop,미상,15,1,0,0,0,0,0,,
+2020-12-23,holiday,false,true,신규,mobile,미국,470,91,27,13,10,8,24,387.0,11
+2020-12-23,holiday,false,true,신규,mobile,미국 외,568,97,18,9,7,3,14,121.0,3
+2020-12-23,holiday,false,true,신규,mobile,미상,6,0,0,0,0,0,0,,
+2020-12-23,holiday,false,true,신규,tablet,미국,26,4,0,0,0,0,0,,
+2020-12-23,holiday,false,true,신규,tablet,미국 외,30,8,1,0,0,0,1,,
+2020-12-23,holiday,false,true,재방문,desktop,미국,196,52,26,11,9,6,23,518.0,7
+2020-12-23,holiday,false,true,재방문,desktop,미국 외,302,95,46,19,18,13,42,1812.0,19
+2020-12-23,holiday,false,true,재방문,desktop,미상,2,1,1,0,0,0,1,,
+2020-12-23,holiday,false,true,재방문,mobile,미국,180,47,24,12,9,6,21,727.0,8
+2020-12-23,holiday,false,true,재방문,mobile,미국 외,195,47,23,13,11,11,21,481.0,12
+2020-12-23,holiday,false,true,재방문,mobile,미상,1,0,0,0,0,0,0,,
+2020-12-23,holiday,false,true,재방문,tablet,미국,5,1,0,0,0,0,0,,
+2020-12-23,holiday,false,true,재방문,tablet,미국 외,8,2,1,0,0,0,1,,
+2020-12-24,holiday,false,true,신규,desktop,미국,566,88,11,2,2,1,9,99.0,1
+2020-12-24,holiday,false,true,신규,desktop,미국 외,704,99,16,2,1,0,16,,
+2020-12-24,holiday,false,true,신규,desktop,미상,14,3,1,0,0,0,1,,
+2020-12-24,holiday,false,true,신규,mobile,미국,418,62,14,7,3,2,13,32.0,2
+2020-12-24,holiday,false,true,신규,mobile,미국 외,500,77,21,5,3,2,19,62.0,2
+2020-12-24,holiday,false,true,신규,mobile,미상,10,2,0,0,0,0,0,,
+2020-12-24,holiday,false,true,신규,tablet,미국,23,7,2,0,0,0,2,,
+2020-12-24,holiday,false,true,신규,tablet,미국 외,28,3,0,0,0,0,0,,
+2020-12-24,holiday,false,true,재방문,desktop,미국,117,31,7,3,2,2,7,194.0,2
+2020-12-24,holiday,false,true,재방문,desktop,미국 외,175,50,21,8,8,6,19,371.0,7
+2020-12-24,holiday,false,true,재방문,desktop,미상,8,3,3,1,1,1,2,59.0,1
+2020-12-24,holiday,false,true,재방문,mobile,미국,104,26,10,6,5,4,8,214.0,4
+2020-12-24,holiday,false,true,재방문,mobile,미국 외,118,25,5,3,2,2,4,60.0,2
+2020-12-24,holiday,false,true,재방문,tablet,미국,7,2,2,2,2,2,1,101.0,2
+2020-12-24,holiday,false,true,재방문,tablet,미국 외,6,0,0,0,0,0,0,,
+2020-12-25,holiday,false,true,신규,desktop,미국,581,73,17,3,1,1,17,91.0,1
+2020-12-25,holiday,false,true,신규,desktop,미국 외,729,91,13,7,3,2,12,64.0,2
+2020-12-25,holiday,false,true,신규,desktop,미상,6,3,0,0,0,0,0,,
+2020-12-25,holiday,false,true,신규,mobile,미국,377,51,6,3,2,1,6,0.0,1
+2020-12-25,holiday,false,true,신규,mobile,미국 외,477,43,6,3,3,2,6,41.0,2
+2020-12-25,holiday,false,true,신규,mobile,미상,4,0,0,0,0,0,0,,
+2020-12-25,holiday,false,true,신규,tablet,미국,27,2,0,0,0,0,0,,
+2020-12-25,holiday,false,true,신규,tablet,미국 외,23,7,2,1,0,0,1,,
+2020-12-25,holiday,false,true,재방문,desktop,미국,115,21,4,3,2,2,3,92.0,2
+2020-12-25,holiday,false,true,재방문,desktop,미국 외,117,20,13,7,5,2,12,41.0,2
+2020-12-25,holiday,false,true,재방문,desktop,미상,2,0,0,0,0,0,0,,
+2020-12-25,holiday,false,true,재방문,mobile,미국,79,18,10,5,5,4,9,115.0,4
+2020-12-25,holiday,false,true,재방문,mobile,미국 외,99,30,15,4,4,3,14,108.0,3
+2020-12-25,holiday,false,true,재방문,mobile,미상,1,0,0,0,0,0,0,,
+2020-12-25,holiday,false,true,재방문,tablet,미국,4,2,1,0,0,0,1,,
+2020-12-25,holiday,false,true,재방문,tablet,미국 외,4,0,0,0,0,0,0,,
+2020-12-26,holiday,false,true,신규,desktop,미국,544,78,17,1,1,1,17,21.0,1
+2020-12-26,holiday,false,true,신규,desktop,미국 외,740,107,20,4,4,3,20,245.0,3
+2020-12-26,holiday,false,true,신규,desktop,미상,14,5,0,0,0,0,0,,
+2020-12-26,holiday,false,true,신규,mobile,미국,384,55,8,2,2,2,7,155.0,2
+2020-12-26,holiday,false,true,신규,mobile,미국 외,492,62,11,3,2,2,9,47.0,2
+2020-12-26,holiday,false,true,신규,mobile,미상,9,0,0,0,0,0,0,,
+2020-12-26,holiday,false,true,신규,tablet,미국,23,2,0,0,0,0,0,,
+2020-12-26,holiday,false,true,신규,tablet,미국 외,26,3,0,0,0,0,0,,
+2020-12-26,holiday,false,true,재방문,desktop,미국,98,27,7,2,1,1,7,0.0,1
+2020-12-26,holiday,false,true,재방문,desktop,미국 외,153,23,4,1,1,0,3,,
+2020-12-26,holiday,false,true,재방문,desktop,미상,5,0,0,0,0,0,0,,
+2020-12-26,holiday,false,true,재방문,mobile,미국,76,21,7,3,3,0,6,,
+2020-12-26,holiday,false,true,재방문,mobile,미국 외,104,25,11,9,7,7,6,257.0,7
+2020-12-26,holiday,false,true,재방문,mobile,미상,1,0,0,0,0,0,0,,
+2020-12-26,holiday,false,true,재방문,tablet,미국,4,1,0,0,0,0,0,,
+2020-12-26,holiday,false,true,재방문,tablet,미국 외,3,1,0,0,0,0,0,,
+2020-12-27,holiday,false,true,신규,desktop,미국,581,94,20,4,4,2,20,124.0,2
+2020-12-27,holiday,false,true,신규,desktop,미국 외,703,101,14,4,3,3,13,166.0,3
+2020-12-27,holiday,false,true,신규,desktop,미상,10,3,0,0,0,0,0,,
+2020-12-27,holiday,false,true,신규,mobile,미국,399,57,11,5,2,1,9,22.0,1
+2020-12-27,holiday,false,true,신규,mobile,미국 외,457,46,10,1,0,0,9,,
+2020-12-27,holiday,false,true,신규,mobile,미상,4,2,1,1,1,0,1,,
+2020-12-27,holiday,false,true,신규,tablet,미국,27,4,1,0,0,0,1,,
+2020-12-27,holiday,false,true,신규,tablet,미국 외,26,4,0,0,0,0,0,,
+2020-12-27,holiday,false,true,재방문,desktop,미국,101,18,9,5,5,3,7,107.0,3
+2020-12-27,holiday,false,true,재방문,desktop,미국 외,154,25,14,6,5,3,12,212.0,3
+2020-12-27,holiday,false,true,재방문,desktop,미상,3,0,0,0,0,0,0,,
+2020-12-27,holiday,false,true,재방문,mobile,미국,98,26,13,5,4,4,12,147.0,4
+2020-12-27,holiday,false,true,재방문,mobile,미국 외,107,31,16,7,5,3,14,335.0,3
+2020-12-27,holiday,false,true,재방문,mobile,미상,1,0,0,0,0,0,0,,
+2020-12-27,holiday,false,true,재방문,tablet,미국,5,0,0,0,0,0,0,,
+2020-12-27,holiday,false,true,재방문,tablet,미국 외,1,1,1,1,1,1,1,48.0,1
+2020-12-28,holiday,false,true,신규,desktop,미국,656,107,19,7,6,4,19,505.0,4
+2020-12-28,holiday,false,true,신규,desktop,미국 외,875,116,28,8,6,4,27,190.0,5
+2020-12-28,holiday,false,true,신규,desktop,미상,10,1,1,0,0,0,1,,
+2020-12-28,holiday,false,true,신규,mobile,미국,453,72,9,2,1,1,8,62.0,1
+2020-12-28,holiday,false,true,신규,mobile,미국 외,537,81,18,2,2,1,18,24.0,1
+2020-12-28,holiday,false,true,신규,mobile,미상,8,2,0,0,0,0,0,,
+2020-12-28,holiday,false,true,신규,tablet,미국,20,2,0,0,0,0,0,,
+2020-12-28,holiday,false,true,신규,tablet,미국 외,37,2,0,0,0,0,0,,
+2020-12-28,holiday,false,true,재방문,desktop,미국,180,30,12,6,6,4,12,266.0,4
+2020-12-28,holiday,false,true,재방문,desktop,미국 외,240,57,26,11,11,8,23,530.0,9
+2020-12-28,holiday,false,true,재방문,desktop,미상,4,1,0,0,0,0,0,,
+2020-12-28,holiday,false,true,재방문,mobile,미국,128,23,10,5,5,5,8,316.0,6
+2020-12-28,holiday,false,true,재방문,mobile,미국 외,183,43,13,6,6,5,12,145.0,5
+2020-12-28,holiday,false,true,재방문,mobile,미상,4,0,0,0,0,0,0,,
+2020-12-28,holiday,false,true,재방문,tablet,미국,9,1,1,1,1,1,1,30.0,1
+2020-12-28,holiday,false,true,재방문,tablet,미국 외,12,1,0,0,0,0,0,,
+2020-12-29,holiday,false,true,신규,desktop,미국,663,86,25,6,4,2,22,169.0,4
+2020-12-29,holiday,false,true,신규,desktop,미국 외,852,114,18,5,4,3,17,113.0,3
+2020-12-29,holiday,false,true,신규,desktop,미상,13,4,0,0,0,0,0,,
+2020-12-29,holiday,false,true,신규,mobile,미국,463,55,13,5,2,2,11,28.0,2
+2020-12-29,holiday,false,true,신규,mobile,미국 외,608,89,15,5,4,3,15,139.0,3
+2020-12-29,holiday,false,true,신규,mobile,미상,10,0,0,0,0,0,0,,
+2020-12-29,holiday,false,true,신규,tablet,미국,25,6,1,0,0,0,1,,
+2020-12-29,holiday,false,true,신규,tablet,미국 외,36,8,2,1,1,1,2,16.0,1
+2020-12-29,holiday,false,true,재방문,desktop,미국,198,43,19,11,10,5,16,450.0,5
+2020-12-29,holiday,false,true,재방문,desktop,미국 외,248,55,20,5,5,3,18,348.0,3
+2020-12-29,holiday,false,true,재방문,desktop,미상,2,0,0,0,0,0,0,,
+2020-12-29,holiday,false,true,재방문,mobile,미국,120,24,10,2,2,1,8,57.0,1
+2020-12-29,holiday,false,true,재방문,mobile,미국 외,169,41,15,2,2,1,15,48.0,1
+2020-12-29,holiday,false,true,재방문,mobile,미상,1,0,0,0,0,0,0,,
+2020-12-29,holiday,false,true,재방문,tablet,미국,17,4,1,0,0,0,1,,
+2020-12-29,holiday,false,true,재방문,tablet,미국 외,10,3,1,0,0,0,1,,
+2020-12-30,holiday,false,true,신규,desktop,미국,655,95,16,5,1,0,16,,
+2020-12-30,holiday,false,true,신규,desktop,미국 외,828,108,14,2,2,1,13,480.0,1
+2020-12-30,holiday,false,true,신규,desktop,미상,10,3,2,1,0,0,1,,
+2020-12-30,holiday,false,true,신규,mobile,미국,426,67,16,1,0,0,16,,
+2020-12-30,holiday,false,true,신규,mobile,미국 외,552,77,15,5,3,2,14,27.0,2
+2020-12-30,holiday,false,true,신규,mobile,미상,5,3,0,0,0,0,0,,
+2020-12-30,holiday,false,true,신규,tablet,미국,27,5,0,0,0,0,0,,
+2020-12-30,holiday,false,true,신규,tablet,미국 외,34,7,3,1,1,1,2,50.0,1
+2020-12-30,holiday,false,true,신규,tablet,미상,1,0,0,0,0,0,0,,
+2020-12-30,holiday,false,true,재방문,desktop,미국,191,37,11,6,4,4,9,243.0,4
+2020-12-30,holiday,false,true,재방문,desktop,미국 외,189,41,17,5,5,5,15,567.0,6
+2020-12-30,holiday,false,true,재방문,desktop,미상,2,0,0,0,0,0,0,,
+2020-12-30,holiday,false,true,재방문,mobile,미국,121,35,14,4,3,3,12,41.0,3
+2020-12-30,holiday,false,true,재방문,mobile,미국 외,151,32,17,8,7,5,14,174.0,6
+2020-12-30,holiday,false,true,재방문,mobile,미상,3,2,0,0,0,0,0,,
+2020-12-30,holiday,false,true,재방문,tablet,미국,10,4,1,0,0,0,1,,
+2020-12-30,holiday,false,true,재방문,tablet,미국 외,8,1,0,0,0,0,0,,
+2020-12-31,holiday,false,true,신규,desktop,미국,543,68,8,4,4,2,8,116.0,2
+2020-12-31,holiday,false,true,신규,desktop,미국 외,691,98,22,8,3,2,20,97.0,2
+2020-12-31,holiday,false,true,신규,desktop,미상,12,4,2,1,1,1,1,75.0,1
+2020-12-31,holiday,false,true,신규,mobile,미국,370,47,7,1,0,0,7,,
+2020-12-31,holiday,false,true,신규,mobile,미국 외,447,50,12,3,2,1,11,26.0,1
+2020-12-31,holiday,false,true,신규,mobile,미상,7,0,0,0,0,0,0,,
+2020-12-31,holiday,false,true,신규,tablet,미국,35,6,2,0,0,0,2,,
+2020-12-31,holiday,false,true,신규,tablet,미국 외,29,4,0,0,0,0,0,,
+2020-12-31,holiday,false,true,재방문,desktop,미국,116,26,16,9,8,5,14,1719.0,7
+2020-12-31,holiday,false,true,재방문,desktop,미국 외,146,30,12,7,4,4,10,344.0,4
+2020-12-31,holiday,false,true,재방문,desktop,미상,7,3,3,0,0,0,3,,
+2020-12-31,holiday,false,true,재방문,mobile,미국,78,19,7,2,1,1,7,10.0,1
+2020-12-31,holiday,false,true,재방문,mobile,미국 외,121,28,13,7,7,5,10,135.0,5
+2020-12-31,holiday,false,true,재방문,tablet,미국,13,2,1,1,1,1,1,55.0,1
+2020-12-31,holiday,false,true,재방문,tablet,미국 외,4,0,0,0,0,0,0,,
+2021-01-01,holiday,false,true,신규,desktop,미국,508,55,8,1,1,0,8,,
+2021-01-01,holiday,false,true,신규,desktop,미국 외,620,83,15,3,2,1,15,305.0,1
+2021-01-01,holiday,false,true,신규,desktop,미상,7,2,1,1,0,0,0,,
+2021-01-01,holiday,false,true,신규,mobile,미국,334,36,8,4,1,0,7,,
+2021-01-01,holiday,false,true,신규,mobile,미국 외,406,57,13,7,5,3,12,91.0,3
+2021-01-01,holiday,false,true,신규,mobile,미상,10,2,1,1,1,1,0,22.0,1
+2021-01-01,holiday,false,true,신규,tablet,미국,22,3,0,0,0,0,0,,
+2021-01-01,holiday,false,true,신규,tablet,미국 외,26,5,1,1,1,1,1,137.0,1
+2021-01-01,holiday,false,true,재방문,desktop,미국,89,17,4,3,2,2,3,200.0,3
+2021-01-01,holiday,false,true,재방문,desktop,미국 외,134,30,8,2,2,1,8,39.0,1
+2021-01-01,holiday,false,true,재방문,desktop,미상,1,1,1,0,0,0,1,,
+2021-01-01,holiday,false,true,재방문,mobile,미국,67,20,8,3,3,3,8,167.0,3
+2021-01-01,holiday,false,true,재방문,mobile,미국 외,80,11,5,0,0,0,5,,
+2021-01-01,holiday,false,true,재방문,mobile,미상,1,0,0,0,0,0,0,,
+2021-01-01,holiday,false,true,재방문,tablet,미국 외,3,0,0,0,0,0,0,,
+2021-01-02,holiday,false,true,신규,desktop,미국,611,79,11,1,1,1,11,21.0,1
+2021-01-02,holiday,false,true,신규,desktop,미국 외,774,113,19,9,3,1,14,11.0,1
+2021-01-02,holiday,false,true,신규,desktop,미상,17,1,0,0,0,0,0,,
+2021-01-02,holiday,false,true,신규,mobile,미국,372,48,11,3,2,1,10,0.0,1
+2021-01-02,holiday,false,true,신규,mobile,미국 외,480,76,11,4,3,3,10,318.0,3
+2021-01-02,holiday,false,true,신규,mobile,미상,8,0,0,0,0,0,0,,
+2021-01-02,holiday,false,true,신규,tablet,미국,26,4,1,1,1,1,1,42.0,1
+2021-01-02,holiday,false,true,신규,tablet,미국 외,32,6,2,1,1,0,1,,
+2021-01-02,holiday,false,true,재방문,desktop,미국,102,25,7,5,4,4,6,602.0,4
+2021-01-02,holiday,false,true,재방문,desktop,미국 외,156,31,8,4,1,0,7,,
+2021-01-02,holiday,false,true,재방문,mobile,미국,65,12,4,3,3,2,4,20.0,2
+2021-01-02,holiday,false,true,재방문,mobile,미국 외,78,9,2,1,1,1,1,12.0,1
+2021-01-02,holiday,false,true,재방문,mobile,미상,1,0,0,0,0,0,0,,
+2021-01-02,holiday,false,true,재방문,tablet,미국,3,1,0,0,0,0,0,,
+2021-01-02,holiday,false,true,재방문,tablet,미국 외,3,2,0,0,0,0,0,,
+2021-01-03,holiday,false,true,신규,desktop,미국,573,91,11,6,2,1,10,2.0,1
+2021-01-03,holiday,false,true,신규,desktop,미국 외,759,96,16,5,3,3,13,256.0,3
+2021-01-03,holiday,false,true,신규,desktop,미상,15,3,0,0,0,0,0,,
+2021-01-03,holiday,false,true,신규,mobile,미국,364,67,9,3,2,2,8,50.0,2
+2021-01-03,holiday,false,true,신규,mobile,미국 외,523,64,5,1,0,0,5,,
+2021-01-03,holiday,false,true,신규,mobile,미상,4,1,0,0,0,0,0,,
+2021-01-03,holiday,false,true,신규,tablet,미국,19,4,2,0,0,0,2,,
+2021-01-03,holiday,false,true,신규,tablet,미국 외,23,3,0,0,0,0,0,,
+2021-01-03,holiday,false,true,신규,tablet,미상,1,0,0,0,0,0,0,,
+2021-01-03,holiday,false,true,재방문,desktop,미국,111,18,8,3,2,1,6,101.0,1
+2021-01-03,holiday,false,true,재방문,desktop,미국 외,183,31,6,5,2,2,5,60.0,2
+2021-01-03,holiday,false,true,재방문,desktop,미상,5,2,1,1,1,1,1,28.0,1
+2021-01-03,holiday,false,true,재방문,mobile,미국,89,20,8,4,2,1,7,72.0,1
+2021-01-03,holiday,false,true,재방문,mobile,미국 외,111,20,5,4,4,4,2,84.0,4
+2021-01-03,holiday,false,true,재방문,mobile,미상,1,0,0,0,0,0,0,,
+2021-01-03,holiday,false,true,재방문,tablet,미국,3,0,0,0,0,0,0,,
+2021-01-03,holiday,false,true,재방문,tablet,미국 외,1,0,0,0,0,0,0,,
+2021-01-04,holiday,false,true,신규,desktop,미국,708,99,17,3,2,1,17,14.0,1
+2021-01-04,holiday,false,true,신규,desktop,미국 외,862,132,23,5,3,2,20,62.0,2
+2021-01-04,holiday,false,true,신규,desktop,미상,15,3,2,0,0,0,2,,
+2021-01-04,holiday,false,true,신규,mobile,미국,424,69,16,3,3,1,15,26.0,1
+2021-01-04,holiday,false,true,신규,mobile,미국 외,577,80,16,3,2,2,13,24.0,2
+2021-01-04,holiday,false,true,신규,mobile,미상,7,0,0,0,0,0,0,,
+2021-01-04,holiday,false,true,신규,tablet,미국,28,10,3,0,0,0,3,,
+2021-01-04,holiday,false,true,신규,tablet,미국 외,35,6,1,1,1,1,1,42.0,1
+2021-01-04,holiday,false,true,신규,tablet,미상,1,1,0,0,0,0,0,,
+2021-01-04,holiday,false,true,재방문,desktop,미국,169,28,9,4,2,2,6,102.0,2
+2021-01-04,holiday,false,true,재방문,desktop,미국 외,222,33,10,5,4,3,9,199.0,3
+2021-01-04,holiday,false,true,재방문,desktop,미상,3,0,0,0,0,0,0,,
+2021-01-04,holiday,false,true,재방문,mobile,미국,138,34,8,4,4,2,7,215.0,2
+2021-01-04,holiday,false,true,재방문,mobile,미국 외,162,29,8,2,1,1,8,49.0,1
+2021-01-04,holiday,false,true,재방문,tablet,미국,10,0,0,0,0,0,0,,
+2021-01-04,holiday,false,true,재방문,tablet,미국 외,6,2,0,0,0,0,0,,
+2021-01-05,off,false,true,신규,desktop,미국,891,127,27,9,6,4,24,129.0,4
+2021-01-05,off,false,true,신규,desktop,미국 외,1075,156,29,7,3,2,28,117.0,2
+2021-01-05,off,false,true,신규,desktop,미상,17,3,1,0,0,0,1,,
+2021-01-05,off,false,true,신규,mobile,미국,621,88,18,1,1,1,18,27.0,2
+2021-01-05,off,false,true,신규,mobile,미국 외,836,101,17,7,5,3,16,234.0,3
+2021-01-05,off,false,true,신규,mobile,미상,10,0,0,0,0,0,0,,
+2021-01-05,off,false,true,신규,tablet,미국,35,5,1,0,0,0,1,,
+2021-01-05,off,false,true,신규,tablet,미국 외,51,9,0,0,0,0,0,,
+2021-01-05,off,false,true,재방문,desktop,미국,245,53,24,7,5,5,19,121.0,5
+2021-01-05,off,false,true,재방문,desktop,미국 외,301,75,25,13,10,7,21,218.0,7
+2021-01-05,off,false,true,재방문,desktop,미상,4,2,1,0,0,0,1,,
+2021-01-05,off,false,true,재방문,mobile,미국,156,42,16,6,3,3,14,126.0,3
+2021-01-05,off,false,true,재방문,mobile,미국 외,220,37,11,4,3,3,9,171.0,3
+2021-01-05,off,false,true,재방문,mobile,미상,6,1,0,0,0,0,0,,
+2021-01-05,off,false,true,재방문,tablet,미국,5,0,0,0,0,0,0,,
+2021-01-05,off,false,true,재방문,tablet,미국 외,12,3,0,0,0,0,0,,
+2021-01-06,off,false,true,신규,desktop,미국,1236,145,43,12,3,2,40,46.0,2
+2021-01-06,off,false,true,신규,desktop,미국 외,1552,203,41,13,8,6,38,590.0,8
+2021-01-06,off,false,true,신규,desktop,미상,24,1,0,0,0,0,0,,
+2021-01-06,off,false,true,신규,mobile,미국,791,86,12,2,2,1,12,55.0,1
+2021-01-06,off,false,true,신규,mobile,미국 외,1037,123,26,7,4,4,22,229.0,4
+2021-01-06,off,false,true,신규,mobile,미상,15,3,1,1,1,1,1,35.0,1
+2021-01-06,off,false,true,신규,tablet,미국,44,5,0,0,0,0,0,,
+2021-01-06,off,false,true,신규,tablet,미국 외,64,5,2,0,0,0,2,,
+2021-01-06,off,false,true,재방문,desktop,미국,323,67,22,8,4,1,18,44.0,1
+2021-01-06,off,false,true,재방문,desktop,미국 외,394,68,26,9,8,6,23,636.0,7
+2021-01-06,off,false,true,재방문,desktop,미상,7,0,0,0,0,0,0,,
+2021-01-06,off,false,true,재방문,mobile,미국,214,44,15,7,6,4,14,234.0,4
+2021-01-06,off,false,true,재방문,mobile,미국 외,272,48,13,3,2,1,11,44.0,1
+2021-01-06,off,false,true,재방문,mobile,미상,6,3,0,0,0,0,0,,
+2021-01-06,off,false,true,재방문,tablet,미국,8,1,0,0,0,0,0,,
+2021-01-06,off,false,true,재방문,tablet,미국 외,8,3,3,3,2,1,2,63.0,1
+2021-01-07,off,false,true,신규,desktop,미국,938,140,26,6,5,4,26,36.0,5
+2021-01-07,off,false,true,신규,desktop,미국 외,1076,138,30,3,2,2,30,117.0,2
+2021-01-07,off,false,true,신규,desktop,미상,21,3,0,0,0,0,0,,
+2021-01-07,off,false,true,신규,mobile,미국,636,83,16,7,2,1,14,90.0,1
+2021-01-07,off,false,true,신규,mobile,미국 외,762,114,27,7,5,3,24,175.0,3
+2021-01-07,off,false,true,신규,mobile,미상,11,3,0,0,0,0,0,,
+2021-01-07,off,false,true,신규,tablet,미국,39,9,1,0,0,0,1,,
+2021-01-07,off,false,true,신규,tablet,미국 외,47,13,3,2,2,0,2,,
+2021-01-07,off,false,true,재방문,desktop,미국,269,75,23,11,10,8,17,625.0,8
+2021-01-07,off,false,true,재방문,desktop,미국 외,380,95,33,12,5,4,29,193.0,4
+2021-01-07,off,false,true,재방문,desktop,미상,8,4,1,0,0,0,1,,
+2021-01-07,off,false,true,재방문,mobile,미국,191,39,9,5,3,1,6,16.0,1
+2021-01-07,off,false,true,재방문,mobile,미국 외,242,51,27,9,5,3,24,228.0,3
+2021-01-07,off,false,true,재방문,mobile,미상,2,0,0,0,0,0,0,,
+2021-01-07,off,false,true,재방문,tablet,미국,10,4,0,0,0,0,0,,
+2021-01-07,off,false,true,재방문,tablet,미국 외,28,3,1,0,0,0,1,,
+2021-01-08,off,false,true,신규,desktop,미국,840,121,23,9,8,8,21,240.0,8
+2021-01-08,off,false,true,신규,desktop,미국 외,994,141,33,13,5,4,30,348.0,4
+2021-01-08,off,false,true,신규,desktop,미상,11,1,0,0,0,0,0,,
+2021-01-08,off,false,true,신규,mobile,미국,556,73,17,7,4,3,15,128.0,3
+2021-01-08,off,false,true,신규,mobile,미국 외,736,97,17,5,5,3,15,296.0,3
+2021-01-08,off,false,true,신규,mobile,미상,11,0,0,0,0,0,0,,
+2021-01-08,off,false,true,신규,tablet,미국,31,7,0,0,0,0,0,,
+2021-01-08,off,false,true,신규,tablet,미국 외,44,4,0,0,0,0,0,,
+2021-01-08,off,false,true,재방문,desktop,미국,286,58,25,7,5,3,23,117.0,3
+2021-01-08,off,false,true,재방문,desktop,미국 외,313,73,24,10,9,6,21,295.0,6
+2021-01-08,off,false,true,재방문,desktop,미상,5,1,0,0,0,0,0,,
+2021-01-08,off,false,true,재방문,mobile,미국,177,50,16,7,6,4,13,192.0,4
+2021-01-08,off,false,true,재방문,mobile,미국 외,215,41,15,1,1,1,15,55.0,1
+2021-01-08,off,false,true,재방문,mobile,미상,4,0,0,0,0,0,0,,
+2021-01-08,off,false,true,재방문,tablet,미국,22,6,3,3,3,1,3,0.0,1
+2021-01-08,off,false,true,재방문,tablet,미국 외,16,0,0,0,0,0,0,,
+2021-01-08,off,false,true,재방문,tablet,미상,1,0,0,0,0,0,0,,
+2021-01-09,off,false,true,신규,desktop,미국,670,97,16,5,4,3,15,419.0,5
+2021-01-09,off,false,true,신규,desktop,미국 외,794,134,24,10,3,2,21,224.0,2
+2021-01-09,off,false,true,신규,desktop,미상,5,1,0,0,0,0,0,,
+2021-01-09,off,false,true,신규,mobile,미국,473,57,11,5,4,3,11,141.0,3
+2021-01-09,off,false,true,신규,mobile,미국 외,561,72,17,4,1,1,14,96.0,1
+2021-01-09,off,false,true,신규,mobile,미상,7,1,0,0,0,0,0,,
+2021-01-09,off,false,true,신규,tablet,미국,32,7,1,0,0,0,1,,
+2021-01-09,off,false,true,신규,tablet,미국 외,25,3,1,0,0,0,1,,
+2021-01-09,off,false,true,재방문,desktop,미국,188,35,8,1,1,0,8,,
+2021-01-09,off,false,true,재방문,desktop,미국 외,195,49,18,7,5,4,14,275.0,4
+2021-01-09,off,false,true,재방문,desktop,미상,6,1,1,0,0,0,1,,
+2021-01-09,off,false,true,재방문,mobile,미국,140,37,11,3,3,3,11,99.0,3
+2021-01-09,off,false,true,재방문,mobile,미국 외,149,25,11,4,4,2,11,109.0,2
+2021-01-09,off,false,true,재방문,mobile,미상,5,1,1,0,0,0,1,,
+2021-01-09,off,false,true,재방문,tablet,미국,2,0,0,0,0,0,0,,
+2021-01-09,off,false,true,재방문,tablet,미국 외,6,1,0,0,0,0,0,,
+2021-01-10,off,false,true,신규,desktop,미국,612,88,11,5,3,2,10,253.0,2
+2021-01-10,off,false,true,신규,desktop,미국 외,734,102,20,6,3,1,16,37.0,1
+2021-01-10,off,false,true,신규,desktop,미상,12,1,0,0,0,0,0,,
+2021-01-10,off,false,true,신규,mobile,미국,408,58,8,3,3,3,8,201.0,3
+2021-01-10,off,false,true,신규,mobile,미국 외,589,87,17,6,3,3,15,90.0,3
+2021-01-10,off,false,true,신규,mobile,미상,9,1,0,0,0,0,0,,
+2021-01-10,off,false,true,신규,tablet,미국,27,7,3,1,0,0,3,,
+2021-01-10,off,false,true,신규,tablet,미국 외,23,4,1,0,0,0,1,,
+2021-01-10,off,false,true,재방문,desktop,미국,141,21,9,2,2,2,9,113.0,2
+2021-01-10,off,false,true,재방문,desktop,미국 외,186,34,13,7,6,4,11,318.0,4
+2021-01-10,off,false,true,재방문,desktop,미상,2,0,0,0,0,0,0,,
+2021-01-10,off,false,true,재방문,mobile,미국,101,22,5,0,0,0,5,,
+2021-01-10,off,false,true,재방문,mobile,미국 외,141,21,5,3,1,0,5,,
+2021-01-10,off,false,true,재방문,mobile,미상,3,1,0,0,0,0,0,,
+2021-01-10,off,false,true,재방문,tablet,미국,10,2,1,0,0,0,1,,
+2021-01-10,off,false,true,재방문,tablet,미국 외,4,2,0,0,0,0,0,,
+2021-01-11,off,false,true,신규,desktop,미국,759,120,23,7,3,1,22,79.0,1
+2021-01-11,off,false,true,신규,desktop,미국 외,939,139,28,11,7,5,26,247.0,5
+2021-01-11,off,false,true,신규,desktop,미상,7,1,0,0,0,0,0,,
+2021-01-11,off,false,true,신규,mobile,미국,540,82,17,4,2,1,16,70.0,1
+2021-01-11,off,false,true,신규,mobile,미국 외,685,117,19,4,2,1,17,96.0,1
+2021-01-11,off,false,true,신규,mobile,미상,9,1,0,0,0,0,0,,
+2021-01-11,off,false,true,신규,tablet,미국,33,3,1,1,1,0,1,,
+2021-01-11,off,false,true,신규,tablet,미국 외,36,6,1,1,1,1,1,13.0,1
+2021-01-11,off,false,true,재방문,desktop,미국,228,48,21,10,9,7,18,351.0,7
+2021-01-11,off,false,true,재방문,desktop,미국 외,303,73,26,8,6,5,23,241.0,5
+2021-01-11,off,false,true,재방문,desktop,미상,3,0,0,0,0,0,0,,
+2021-01-11,off,false,true,재방문,mobile,미국,182,42,19,6,3,2,19,59.0,2
+2021-01-11,off,false,true,재방문,mobile,미국 외,201,46,19,4,4,3,18,232.0,3
+2021-01-11,off,false,true,재방문,mobile,미상,3,0,0,0,0,0,0,,
+2021-01-11,off,false,true,재방문,tablet,미국,12,2,0,0,0,0,0,,
+2021-01-11,off,false,true,재방문,tablet,미국 외,13,4,0,0,0,0,0,,
+2021-01-12,off,false,true,신규,desktop,미국,885,137,25,8,5,5,23,84.0,5
+2021-01-12,off,false,true,신규,desktop,미국 외,1094,185,36,8,5,3,35,123.0,3
+2021-01-12,off,false,true,신규,desktop,미상,16,4,1,0,0,0,1,,
+2021-01-12,off,false,true,신규,mobile,미국,624,97,19,7,6,4,16,241.0,4
+2021-01-12,off,false,true,신규,mobile,미국 외,817,130,16,8,4,4,12,301.0,4
+2021-01-12,off,false,true,신규,mobile,미상,7,0,0,0,0,0,0,,
+2021-01-12,off,false,true,신규,tablet,미국,33,6,1,0,0,0,1,,
+2021-01-12,off,false,true,신규,tablet,미국 외,43,6,1,1,1,1,1,101.0,1
+2021-01-12,off,false,true,재방문,desktop,미국,306,77,27,15,13,8,25,686.0,8
+2021-01-12,off,false,true,재방문,desktop,미국 외,377,94,28,14,11,9,23,564.0,11
+2021-01-12,off,false,true,재방문,desktop,미상,6,1,0,0,0,0,0,,
+2021-01-12,off,false,true,재방문,mobile,미국,227,47,15,12,9,7,14,357.0,10
+2021-01-12,off,false,true,재방문,mobile,미국 외,257,57,18,4,3,1,16,19.0,1
+2021-01-12,off,false,true,재방문,mobile,미상,2,0,0,0,0,0,0,,
+2021-01-12,off,false,true,재방문,tablet,미국,8,0,0,0,0,0,0,,
+2021-01-12,off,false,true,재방문,tablet,미국 외,19,7,3,2,1,1,3,71.0,1
+2021-01-13,off,false,true,신규,desktop,미국,847,146,23,8,4,3,19,241.0,3
+2021-01-13,off,false,true,신규,desktop,미국 외,1148,161,39,9,5,3,37,83.0,3
+2021-01-13,off,false,true,신규,desktop,미상,10,4,1,1,1,0,1,,
+2021-01-13,off,false,true,신규,mobile,미국,662,99,23,13,6,4,20,259.0,4
+2021-01-13,off,false,true,신규,mobile,미국 외,778,123,18,8,5,3,16,207.0,3
+2021-01-13,off,false,true,신규,mobile,미상,9,1,0,0,0,0,0,,
+2021-01-13,off,false,true,신규,tablet,미국,28,4,1,0,0,0,1,,
+2021-01-13,off,false,true,신규,tablet,미국 외,37,4,0,0,0,0,0,,
+2021-01-13,off,false,true,재방문,desktop,미국,286,64,20,10,9,6,19,337.0,7
+2021-01-13,off,false,true,재방문,desktop,미국 외,327,81,39,19,15,8,32,418.0,8
+2021-01-13,off,false,true,재방문,desktop,미상,2,0,0,0,0,0,0,,
+2021-01-13,off,false,true,재방문,mobile,미국,181,31,17,10,9,6,15,264.0,6
+2021-01-13,off,false,true,재방문,mobile,미국 외,232,55,20,7,4,2,19,49.0,2
+2021-01-13,off,false,true,재방문,tablet,미국,8,1,0,0,0,0,0,,
+2021-01-13,off,false,true,재방문,tablet,미국 외,15,0,0,0,0,0,0,,
+2021-01-14,off,false,true,신규,desktop,미국,838,164,36,11,5,2,34,102.0,2
+2021-01-14,off,false,true,신규,desktop,미국 외,1049,186,39,11,8,5,36,230.0,5
+2021-01-14,off,false,true,신규,desktop,미상,11,2,1,0,0,0,1,,
+2021-01-14,off,false,true,신규,mobile,미국,595,98,26,7,5,3,23,119.0,3
+2021-01-14,off,false,true,신규,mobile,미국 외,711,115,24,11,11,7,19,345.0,10
+2021-01-14,off,false,true,신규,mobile,미상,6,3,0,0,0,0,0,,
+2021-01-14,off,false,true,신규,tablet,미국,29,8,1,0,0,0,1,,
+2021-01-14,off,false,true,신규,tablet,미국 외,44,9,1,0,0,0,1,,
+2021-01-14,off,false,true,재방문,desktop,미국,265,66,22,7,7,5,20,240.0,5
+2021-01-14,off,false,true,재방문,desktop,미국 외,352,89,38,17,14,14,30,698.0,16
+2021-01-14,off,false,true,재방문,desktop,미상,6,1,1,0,0,0,1,,
+2021-01-14,off,false,true,재방문,mobile,미국,175,44,14,6,6,5,13,1012.0,5
+2021-01-14,off,false,true,재방문,mobile,미국 외,253,56,23,13,9,6,21,445.0,6
+2021-01-14,off,false,true,재방문,tablet,미국,7,4,1,0,0,0,1,,
+2021-01-14,off,false,true,재방문,tablet,미국 외,22,3,2,0,0,0,2,,
+2021-01-15,off,false,true,신규,desktop,미국,739,125,26,7,6,3,26,139.0,3
+2021-01-15,off,false,true,신규,desktop,미국 외,954,144,27,9,7,5,23,227.0,5
+2021-01-15,off,false,true,신규,desktop,미상,19,6,2,1,0,0,2,,
+2021-01-15,off,false,true,신규,mobile,미국,530,85,21,5,4,4,21,342.0,6
+2021-01-15,off,false,true,신규,mobile,미국 외,683,111,29,12,9,5,25,359.0,5
+2021-01-15,off,false,true,신규,mobile,미상,12,3,0,0,0,0,0,,
+2021-01-15,off,false,true,신규,tablet,미국,29,6,0,0,0,0,0,,
+2021-01-15,off,false,true,신규,tablet,미국 외,37,6,1,1,0,0,0,,
+2021-01-15,off,false,true,재방문,desktop,미국,250,53,16,7,5,3,14,80.0,3
+2021-01-15,off,false,true,재방문,desktop,미국 외,314,70,28,11,10,7,26,510.0,14
+2021-01-15,off,false,true,재방문,desktop,미상,2,1,1,1,1,1,1,21.0,1
+2021-01-15,off,false,true,재방문,mobile,미국,155,46,14,6,4,4,13,90.0,4
+2021-01-15,off,false,true,재방문,mobile,미국 외,190,52,16,7,5,4,12,233.0,4
+2021-01-15,off,false,true,재방문,mobile,미상,3,2,1,1,1,0,1,,
+2021-01-15,off,false,true,재방문,tablet,미국,8,4,1,0,0,0,1,,
+2021-01-15,off,false,true,재방문,tablet,미국 외,10,4,2,2,2,2,1,70.0,2
+2021-01-16,off,false,true,신규,desktop,미국,626,105,26,6,1,1,26,54.0,1
+2021-01-16,off,false,true,신규,desktop,미국 외,776,120,21,9,6,4,20,79.0,4
+2021-01-16,off,false,true,신규,desktop,미상,12,0,0,0,0,0,0,,
+2021-01-16,off,false,true,신규,mobile,미국,465,69,15,5,2,2,14,12.0,2
+2021-01-16,off,false,true,신규,mobile,미국 외,584,102,19,6,5,4,18,168.0,5
+2021-01-16,off,false,true,신규,mobile,미상,9,0,0,0,0,0,0,,
+2021-01-16,off,false,true,신규,tablet,미국,33,3,0,0,0,0,0,,
+2021-01-16,off,false,true,신규,tablet,미국 외,33,6,1,0,0,0,1,,
+2021-01-16,off,false,true,신규,tablet,미상,1,0,0,0,0,0,0,,
+2021-01-16,off,false,true,재방문,desktop,미국,157,31,11,4,1,1,10,98.0,1
+2021-01-16,off,false,true,재방문,desktop,미국 외,210,35,17,11,9,5,12,225.0,5
+2021-01-16,off,false,true,재방문,desktop,미상,2,0,0,0,0,0,0,,
+2021-01-16,off,false,true,재방문,mobile,미국,109,31,13,5,3,3,13,365.0,3
+2021-01-16,off,false,true,재방문,mobile,미국 외,141,28,8,5,5,4,6,405.0,5
+2021-01-16,off,false,true,재방문,tablet,미국,9,1,0,0,0,0,0,,
+2021-01-16,off,false,true,재방문,tablet,미국 외,10,2,0,0,0,0,0,,
+2021-01-17,off,false,true,신규,desktop,미국,628,85,18,9,6,3,17,29.0,3
+2021-01-17,off,false,true,신규,desktop,미국 외,786,119,18,11,9,5,14,176.0,5
+2021-01-17,off,false,true,신규,desktop,미상,15,2,1,0,0,0,1,,
+2021-01-17,off,false,true,신규,mobile,미국,383,45,13,3,2,1,13,32.0,1
+2021-01-17,off,false,true,신규,mobile,미국 외,522,96,19,1,0,0,19,,
+2021-01-17,off,false,true,신규,mobile,미상,8,3,1,0,0,0,1,,
+2021-01-17,off,false,true,신규,tablet,미국,15,3,2,0,0,0,2,,
+2021-01-17,off,false,true,신규,tablet,미국 외,38,11,1,0,0,0,1,,
+2021-01-17,off,false,true,신규,tablet,미상,2,1,0,0,0,0,0,,
+2021-01-17,off,false,true,재방문,desktop,미국,159,31,13,6,3,1,10,55.0,1
+2021-01-17,off,false,true,재방문,desktop,미국 외,192,24,5,2,2,1,4,66.0,1
+2021-01-17,off,false,true,재방문,desktop,미상,5,1,0,0,0,0,0,,
+2021-01-17,off,false,true,재방문,mobile,미국,103,16,3,2,2,2,2,54.0,2
+2021-01-17,off,false,true,재방문,mobile,미국 외,125,17,6,1,1,1,5,69.0,1
+2021-01-17,off,false,true,재방문,tablet,미국,6,1,1,0,0,0,1,,
+2021-01-17,off,false,true,재방문,tablet,미국 외,1,0,0,0,0,0,0,,
+2021-01-18,off,false,true,신규,desktop,미국,688,105,13,5,2,2,12,420.0,2
+2021-01-18,off,false,true,신규,desktop,미국 외,885,112,22,4,1,0,20,,
+2021-01-18,off,false,true,신규,desktop,미상,16,1,0,0,0,0,0,,
+2021-01-18,off,false,true,신규,mobile,미국,487,68,18,8,5,4,15,326.0,4
+2021-01-18,off,false,true,신규,mobile,미국 외,627,84,17,5,2,1,17,13.0,1
+2021-01-18,off,false,true,신규,mobile,미상,7,1,1,1,1,1,1,15.0,1
+2021-01-18,off,false,true,신규,tablet,미국,14,1,1,0,0,0,1,,
+2021-01-18,off,false,true,신규,tablet,미국 외,38,3,0,0,0,0,0,,
+2021-01-18,off,false,true,재방문,desktop,미국,235,41,17,6,4,1,17,17.0,1
+2021-01-18,off,false,true,재방문,desktop,미국 외,283,48,16,8,6,5,14,125.0,5
+2021-01-18,off,false,true,재방문,desktop,미상,2,0,0,0,0,0,0,,
+2021-01-18,off,false,true,재방문,mobile,미국,139,32,8,4,3,2,8,106.0,2
+2021-01-18,off,false,true,재방문,mobile,미국 외,167,20,8,6,3,2,6,160.0,2
+2021-01-18,off,false,true,재방문,mobile,미상,1,0,0,0,0,0,0,,
+2021-01-18,off,false,true,재방문,tablet,미국,8,5,1,0,0,0,1,,
+2021-01-18,off,false,true,재방문,tablet,미국 외,13,1,0,0,0,0,0,,
+2021-01-19,off,false,true,신규,desktop,미국,825,149,26,8,6,3,25,210.0,3
+2021-01-19,off,false,true,신규,desktop,미국 외,956,184,32,16,10,6,29,282.0,7
+2021-01-19,off,false,true,신규,desktop,미상,18,3,0,0,0,0,0,,
+2021-01-19,off,false,true,신규,mobile,미국,533,103,21,6,4,3,19,201.0,3
+2021-01-19,off,false,true,신규,mobile,미국 외,666,124,23,8,5,3,20,210.0,3
+2021-01-19,off,false,true,신규,mobile,미상,14,2,0,0,0,0,0,,
+2021-01-19,off,false,true,신규,tablet,미국,28,9,4,2,2,2,4,92.0,2
+2021-01-19,off,false,true,신규,tablet,미국 외,43,12,2,1,1,1,2,85.0,1
+2021-01-19,off,false,true,신규,tablet,미상,1,1,0,0,0,0,0,,
+2021-01-19,off,false,true,재방문,desktop,미국,291,62,21,11,9,8,19,400.0,8
+2021-01-19,off,false,true,재방문,desktop,미국 외,311,62,25,13,13,7,22,300.0,7
+2021-01-19,off,false,true,재방문,desktop,미상,4,2,0,0,0,0,0,,
+2021-01-19,off,false,true,재방문,mobile,미국,214,59,19,8,7,6,18,216.0,6
+2021-01-19,off,false,true,재방문,mobile,미국 외,253,60,24,11,9,7,20,1672.0,7
+2021-01-19,off,false,true,재방문,mobile,미상,1,0,0,0,0,0,0,,
+2021-01-19,off,false,true,재방문,tablet,미국,12,2,1,1,1,1,1,88.0,1
+2021-01-19,off,false,true,재방문,tablet,미국 외,17,5,0,0,0,0,0,,
+2021-01-20,off,false,true,신규,desktop,미국,903,214,40,18,15,10,35,886.0,10
+2021-01-20,off,false,true,신규,desktop,미국 외,1135,274,49,20,18,13,44,901.0,13
+2021-01-20,off,false,true,신규,desktop,미상,15,2,0,0,0,0,0,,
+2021-01-20,off,false,true,신규,mobile,미국,566,129,18,7,3,2,15,77.0,2
+2021-01-20,off,false,true,신규,mobile,미국 외,811,186,34,16,13,11,31,793.0,12
+2021-01-20,off,false,true,신규,mobile,미상,10,0,0,0,0,0,0,,
+2021-01-20,off,false,true,신규,tablet,미국,35,10,0,0,0,0,0,,
+2021-01-20,off,false,true,신규,tablet,미국 외,39,6,1,1,1,0,1,,
+2021-01-20,off,false,true,재방문,desktop,미국,338,115,47,24,20,15,37,815.0,15
+2021-01-20,off,false,true,재방문,desktop,미국 외,397,87,37,23,22,18,32,959.0,18
+2021-01-20,off,false,true,재방문,desktop,미상,6,0,0,0,0,0,0,,
+2021-01-20,off,false,true,재방문,mobile,미국,221,70,22,12,9,9,18,653.0,9
+2021-01-20,off,false,true,재방문,mobile,미국 외,304,97,33,20,19,16,29,1588.0,16
+2021-01-20,off,false,true,재방문,mobile,미상,1,0,0,0,0,0,0,,
+2021-01-20,off,false,true,재방문,tablet,미국,16,4,1,1,0,0,0,,
+2021-01-20,off,false,true,재방문,tablet,미국 외,8,3,1,1,1,1,1,93.0,1
+2021-01-21,off,false,true,신규,desktop,미국,874,255,32,13,10,3,29,212.0,3
+2021-01-21,off,false,true,신규,desktop,미국 외,1109,350,50,21,10,9,48,492.0,9
+2021-01-21,off,false,true,신규,desktop,미상,21,6,2,1,0,0,1,,
+2021-01-21,off,false,true,신규,mobile,미국,595,181,14,5,3,1,12,16.0,1
+2021-01-21,off,false,true,신규,mobile,미국 외,737,217,27,12,6,3,22,636.0,3
+2021-01-21,off,false,true,신규,mobile,미상,12,2,0,0,0,0,0,,
+2021-01-21,off,false,true,신규,tablet,미국,37,3,0,0,0,0,0,,
+2021-01-21,off,false,true,신규,tablet,미국 외,50,13,2,1,1,0,2,,
+2021-01-21,off,false,true,재방문,desktop,미국,312,105,32,13,12,10,30,888.0,10
+2021-01-21,off,false,true,재방문,desktop,미국 외,374,108,35,21,14,12,31,1312.0,15
+2021-01-21,off,false,true,재방문,desktop,미상,3,1,1,0,0,0,1,,
+2021-01-21,off,false,true,재방문,mobile,미국,229,59,12,6,4,4,12,243.0,4
+2021-01-21,off,false,true,재방문,mobile,미국 외,301,103,30,12,11,7,27,382.0,7
+2021-01-21,off,false,true,재방문,mobile,미상,5,0,0,0,0,0,0,,
+2021-01-21,off,false,true,재방문,tablet,미국,15,5,2,2,1,1,1,44.0,1
+2021-01-21,off,false,true,재방문,tablet,미국 외,13,5,2,0,0,0,2,,
+2021-01-22,off,false,true,신규,desktop,미국,768,217,29,14,11,6,26,313.0,6
+2021-01-22,off,false,true,신규,desktop,미국 외,970,267,43,18,8,7,33,370.0,7
+2021-01-22,off,false,true,신규,desktop,미상,8,1,0,0,0,0,0,,
+2021-01-22,off,false,true,신규,mobile,미국,489,131,19,11,7,5,14,300.0,5
+2021-01-22,off,false,true,신규,mobile,미국 외,652,166,31,17,15,10,27,619.0,10
+2021-01-22,off,false,true,신규,mobile,미상,6,0,0,0,0,0,0,,
+2021-01-22,off,false,true,신규,tablet,미국,31,3,1,0,0,0,1,,
+2021-01-22,off,false,true,신규,tablet,미국 외,27,10,0,0,0,0,0,,
+2021-01-22,off,false,true,신규,tablet,미상,1,1,0,0,0,0,0,,
+2021-01-22,off,false,true,재방문,desktop,미국,297,80,32,25,23,18,26,1027.0,18
+2021-01-22,off,false,true,재방문,desktop,미국 외,380,132,53,36,29,20,43,1618.0,28
+2021-01-22,off,false,true,재방문,desktop,미상,1,0,0,0,0,0,0,,
+2021-01-22,off,false,true,재방문,mobile,미국,205,60,19,13,11,6,14,245.0,6
+2021-01-22,off,false,true,재방문,mobile,미국 외,239,81,33,20,20,16,28,860.0,17
+2021-01-22,off,false,true,재방문,mobile,미상,1,0,0,0,0,0,0,,
+2021-01-22,off,false,true,재방문,tablet,미국,8,2,1,0,0,0,1,,
+2021-01-22,off,false,true,재방문,tablet,미국 외,6,3,1,1,1,1,1,130.0,1
+2021-01-23,off,false,true,신규,desktop,미국,597,127,21,9,7,4,17,229.0,4
+2021-01-23,off,false,true,신규,desktop,미국 외,781,180,26,13,9,6,22,428.0,6
+2021-01-23,off,false,true,신규,desktop,미상,15,2,0,0,0,0,0,,
+2021-01-23,off,false,true,신규,mobile,미국,410,94,16,7,5,4,15,156.0,4
+2021-01-23,off,false,true,신규,mobile,미국 외,557,130,15,8,3,2,10,110.0,2
+2021-01-23,off,false,true,신규,mobile,미상,12,3,0,0,0,0,0,,
+2021-01-23,off,false,true,신규,tablet,미국,21,9,2,2,1,1,0,40.0,1
+2021-01-23,off,false,true,신규,tablet,미국 외,35,8,2,0,0,0,2,,
+2021-01-23,off,false,true,재방문,desktop,미국,172,38,9,6,6,5,9,114.0,5
+2021-01-23,off,false,true,재방문,desktop,미국 외,217,67,31,17,13,8,25,830.0,8
+2021-01-23,off,false,true,재방문,desktop,미상,5,2,1,0,0,0,1,,
+2021-01-23,off,false,true,재방문,mobile,미국,138,42,13,8,6,5,11,266.0,5
+2021-01-23,off,false,true,재방문,mobile,미국 외,151,35,15,7,6,5,13,325.0,5
+2021-01-23,off,false,true,재방문,mobile,미상,7,1,0,0,0,0,0,,
+2021-01-23,off,false,true,재방문,tablet,미국,6,3,2,1,1,1,2,102.0,1
+2021-01-23,off,false,true,재방문,tablet,미국 외,8,2,1,0,0,0,1,,
+2021-01-24,off,false,true,신규,desktop,미국,600,128,20,12,8,5,17,182.0,5
+2021-01-24,off,false,true,신규,desktop,미국 외,769,169,23,10,7,6,22,398.0,6
+2021-01-24,off,false,true,신규,desktop,미상,11,1,1,1,0,0,0,,
+2021-01-24,off,false,true,신규,mobile,미국,397,77,20,10,7,5,18,441.0,5
+2021-01-24,off,false,true,신규,mobile,미국 외,475,96,16,6,4,2,16,70.0,2
+2021-01-24,off,false,true,신규,mobile,미상,4,0,0,0,0,0,0,,
+2021-01-24,off,false,true,신규,tablet,미국,26,5,0,0,0,0,0,,
+2021-01-24,off,false,true,신규,tablet,미국 외,28,7,2,0,0,0,2,,
+2021-01-24,off,false,true,신규,tablet,미상,1,0,0,0,0,0,0,,
+2021-01-24,off,false,true,재방문,desktop,미국,182,39,7,3,2,2,5,42.0,2
+2021-01-24,off,false,true,재방문,desktop,미국 외,216,55,19,10,8,6,16,1089.0,11
+2021-01-24,off,false,true,재방문,desktop,미상,1,0,0,0,0,0,0,,
+2021-01-24,off,false,true,재방문,mobile,미국,116,19,6,5,5,2,6,79.0,2
+2021-01-24,off,false,true,재방문,mobile,미국 외,123,39,14,12,8,7,11,431.0,7
+2021-01-24,off,false,true,재방문,mobile,미상,4,1,0,0,0,0,0,,
+2021-01-24,off,false,true,재방문,tablet,미국,7,3,1,0,0,0,1,,
+2021-01-24,off,false,true,재방문,tablet,미국 외,8,4,0,0,0,0,0,,
+2021-01-25,off,false,true,신규,desktop,미국,711,181,25,12,9,7,25,474.0,7
+2021-01-25,off,false,true,신규,desktop,미국 외,946,215,23,9,7,6,21,324.0,6
+2021-01-25,off,false,true,신규,desktop,미상,13,0,0,0,0,0,0,,
+2021-01-25,off,false,true,신규,mobile,미국,486,112,14,4,2,2,13,22.0,2
+2021-01-25,off,false,true,신규,mobile,미국 외,640,165,14,6,4,3,13,87.0,3
+2021-01-25,off,false,true,신규,mobile,미상,9,1,0,0,0,0,0,,
+2021-01-25,off,false,true,신규,tablet,미국,34,12,2,1,0,0,2,,
+2021-01-25,off,false,true,신규,tablet,미국 외,38,3,0,0,0,0,0,,
+2021-01-25,off,false,true,재방문,desktop,미국,283,68,24,14,13,10,21,434.0,10
+2021-01-25,off,false,true,재방문,desktop,미국 외,323,84,21,12,9,9,18,601.0,11
+2021-01-25,off,false,true,재방문,desktop,미상,3,0,0,0,0,0,0,,
+2021-01-25,off,false,true,재방문,mobile,미국,196,53,16,11,10,9,15,614.0,9
+2021-01-25,off,false,true,재방문,mobile,미국 외,204,50,21,12,11,9,17,288.0,9
+2021-01-25,off,false,true,재방문,mobile,미상,3,2,1,1,1,1,1,51.0,1
+2021-01-25,off,false,true,재방문,tablet,미국,5,1,1,1,1,1,1,21.0,1
+2021-01-25,off,false,true,재방문,tablet,미국 외,12,1,1,1,1,1,1,111.0,1
+2021-01-26,off,false,true,신규,desktop,미국,741,154,24,11,2,0,20,,
+2021-01-26,off,false,true,신규,desktop,미국 외,942,216,26,9,5,3,21,24.0,3
+2021-01-26,off,false,true,신규,desktop,미상,16,4,0,0,0,0,0,,
+2021-01-26,off,false,true,신규,mobile,미국,535,138,15,6,5,5,13,10.0,5
+2021-01-26,off,false,true,신규,mobile,미국 외,607,151,30,12,8,3,24,68.0,3
+2021-01-26,off,false,true,신규,mobile,미상,12,2,0,0,0,0,0,,
+2021-01-26,off,false,true,신규,tablet,미국,29,6,0,0,0,0,0,,
+2021-01-26,off,false,true,신규,tablet,미국 외,37,10,1,0,0,0,1,,
+2021-01-26,off,false,true,재방문,desktop,미국,294,67,21,13,10,10,18,180.0,10
+2021-01-26,off,false,true,재방문,desktop,미국 외,394,92,28,17,16,10,21,285.0,10
+2021-01-26,off,false,true,재방문,desktop,미상,4,2,0,0,0,0,0,,
+2021-01-26,off,false,true,재방문,mobile,미국,203,59,13,7,7,7,12,328.0,7
+2021-01-26,off,false,true,재방문,mobile,미국 외,246,58,15,11,10,10,13,322.0,10
+2021-01-26,off,false,true,재방문,mobile,미상,4,1,0,0,0,0,0,,
+2021-01-26,off,false,true,재방문,tablet,미국,12,2,0,0,0,0,0,,
+2021-01-26,off,false,true,재방문,tablet,미국 외,13,5,1,1,1,1,0,0.0,1
+2021-01-27,off,false,true,신규,desktop,미국,846,217,27,15,10,5,24,16.0,5
+2021-01-27,off,false,true,신규,desktop,미국 외,1060,262,45,11,8,5,41,86.0,6
+2021-01-27,off,false,true,신규,desktop,미상,14,2,1,0,0,0,1,,
+2021-01-27,off,false,true,신규,mobile,미국,577,148,31,12,5,4,28,29.0,4
+2021-01-27,off,false,true,신규,mobile,미국 외,697,192,37,13,10,5,34,22.0,6
+2021-01-27,off,false,true,신규,mobile,미상,10,5,0,0,0,0,0,,
+2021-01-27,off,false,true,신규,tablet,미국,27,7,2,1,0,0,2,,
+2021-01-27,off,false,true,신규,tablet,미국 외,49,9,3,1,1,1,2,0.0,1
+2021-01-27,off,false,true,신규,tablet,미상,2,0,0,0,0,0,0,,
+2021-01-27,off,false,true,재방문,desktop,미국,352,97,33,9,5,2,28,0.0,2
+2021-01-27,off,false,true,재방문,desktop,미국 외,436,113,37,20,14,6,28,70.0,6
+2021-01-27,off,false,true,재방문,desktop,미상,6,3,3,2,1,1,2,16.0,1
+2021-01-27,off,false,true,재방문,mobile,미국,238,57,24,9,8,5,18,29.0,5
+2021-01-27,off,false,true,재방문,mobile,미국 외,256,81,34,27,23,17,26,189.0,18
+2021-01-27,off,false,true,재방문,mobile,미상,5,0,0,0,0,0,0,,
+2021-01-27,off,false,true,재방문,tablet,미국,8,4,0,0,0,0,0,,
+2021-01-27,off,false,true,재방문,tablet,미국 외,16,4,1,0,0,0,1,,
+2021-01-28,off,false,true,신규,desktop,미국,775,194,27,5,3,3,25,0.0,3
+2021-01-28,off,false,true,신규,desktop,미국 외,966,227,28,9,5,3,25,13.0,3
+2021-01-28,off,false,true,신규,desktop,미상,18,6,2,1,0,0,2,,
+2021-01-28,off,false,true,신규,mobile,미국,563,121,20,10,6,4,17,4.0,4
+2021-01-28,off,false,true,신규,mobile,미국 외,627,149,13,4,2,2,12,0.0,2
+2021-01-28,off,false,true,신규,mobile,미상,9,4,0,0,0,0,0,,
+2021-01-28,off,false,true,신규,tablet,미국,32,8,0,0,0,0,0,,
+2021-01-28,off,false,true,신규,tablet,미국 외,24,10,0,0,0,0,0,,
+2021-01-28,off,false,true,재방문,desktop,미국,304,87,36,16,14,13,33,14.0,13
+2021-01-28,off,false,true,재방문,desktop,미국 외,388,89,29,11,9,8,25,78.0,8
+2021-01-28,off,false,true,재방문,desktop,미상,7,2,0,0,0,0,0,,
+2021-01-28,off,false,true,재방문,mobile,미국,216,63,30,15,14,10,26,19.0,10
+2021-01-28,off,false,true,재방문,mobile,미국 외,265,67,23,15,13,10,20,0.0,10
+2021-01-28,off,false,true,재방문,mobile,미상,3,0,0,0,0,0,0,,
+2021-01-28,off,false,true,재방문,tablet,미국,12,5,4,2,2,1,3,0.0,1
+2021-01-28,off,false,true,재방문,tablet,미국 외,7,3,1,1,1,1,1,0.0,1
+2021-01-29,off,false,true,신규,desktop,미국,695,158,24,9,6,4,22,48.0,4
+2021-01-29,off,false,true,신규,desktop,미국 외,901,201,32,13,11,7,28,5.0,7
+2021-01-29,off,false,true,신규,desktop,미상,9,3,1,0,0,0,1,,
+2021-01-29,off,false,true,신규,mobile,미국,464,88,11,4,2,2,11,0.0,2
+2021-01-29,off,false,true,신규,mobile,미국 외,629,126,23,7,5,4,19,37.0,4
+2021-01-29,off,false,true,신규,mobile,미상,6,0,0,0,0,0,0,,
+2021-01-29,off,false,true,신규,tablet,미국,32,9,0,0,0,0,0,,
+2021-01-29,off,false,true,신규,tablet,미국 외,34,11,4,4,4,3,2,0.0,3
+2021-01-29,off,false,true,신규,tablet,미상,1,1,0,0,0,0,0,,
+2021-01-29,off,false,true,재방문,desktop,미국,278,86,30,19,17,10,25,0.0,10
+2021-01-29,off,false,true,재방문,desktop,미국 외,316,93,30,13,10,8,26,70.0,8
+2021-01-29,off,false,true,재방문,desktop,미상,5,0,0,0,0,0,0,,
+2021-01-29,off,false,true,재방문,mobile,미국,185,46,11,8,6,4,9,0.0,4
+2021-01-29,off,false,true,재방문,mobile,미국 외,215,61,25,16,11,11,18,30.0,11
+2021-01-29,off,false,true,재방문,tablet,미국,11,4,0,0,0,0,0,,
+2021-01-29,off,false,true,재방문,tablet,미국 외,10,2,0,0,0,0,0,,
+2021-01-30,off,false,true,신규,desktop,미국,585,114,17,2,1,1,17,0.0,1
+2021-01-30,off,false,true,신규,desktop,미국 외,683,137,23,7,3,2,19,17.0,2
+2021-01-30,off,false,true,신규,desktop,미상,10,3,1,0,0,0,1,,
+2021-01-30,off,false,true,신규,mobile,미국,399,78,13,3,3,2,12,0.0,2
+2021-01-30,off,false,true,신규,mobile,미국 외,479,95,15,5,3,3,13,70.0,4
+2021-01-30,off,false,true,신규,mobile,미상,5,3,0,0,0,0,0,,
+2021-01-30,off,false,true,신규,tablet,미국,22,3,0,0,0,0,0,,
+2021-01-30,off,false,true,신규,tablet,미국 외,29,9,4,2,0,0,4,,
+2021-01-30,off,false,true,재방문,desktop,미국,160,39,13,5,4,3,12,16.0,3
+2021-01-30,off,false,true,재방문,desktop,미국 외,229,58,23,17,11,10,15,0.0,10
+2021-01-30,off,false,true,재방문,desktop,미상,8,2,1,1,0,0,1,,
+2021-01-30,off,false,true,재방문,mobile,미국,119,25,8,4,4,3,7,28.0,3
+2021-01-30,off,false,true,재방문,mobile,미국 외,152,36,9,5,4,2,7,28.0,2
+2021-01-30,off,false,true,재방문,mobile,미상,2,0,0,0,0,0,0,,
+2021-01-30,off,false,true,재방문,tablet,미국,7,2,0,0,0,0,0,,
+2021-01-30,off,false,true,재방문,tablet,미국 외,11,2,1,0,0,0,1,,
+2021-01-31,off,false,true,신규,desktop,미국,537,118,12,4,0,0,12,,
+2021-01-31,off,false,true,신규,desktop,미국 외,708,135,24,13,10,3,21,0.0,3
+2021-01-31,off,false,true,신규,desktop,미상,10,0,0,0,0,0,0,,
+2021-01-31,off,false,true,신규,mobile,미국,376,73,15,7,4,3,13,0.0,3
+2021-01-31,off,false,true,신규,mobile,미국 외,497,92,14,4,2,1,13,0.0,1
+2021-01-31,off,false,true,신규,mobile,미상,4,0,0,0,0,0,0,,
+2021-01-31,off,false,true,신규,tablet,미국,19,2,1,1,1,1,1,0.0,1
+2021-01-31,off,false,true,신규,tablet,미국 외,41,7,1,1,0,0,1,,
+2021-01-31,off,false,true,재방문,desktop,미국,154,34,14,7,5,1,12,0.0,1
+2021-01-31,off,false,true,재방문,desktop,미국 외,214,45,15,9,8,7,14,0.0,7
+2021-01-31,off,false,true,재방문,desktop,미상,2,0,0,0,0,0,0,,
+2021-01-31,off,false,true,재방문,mobile,미국,138,33,12,7,3,0,9,,
+2021-01-31,off,false,true,재방문,mobile,미국 외,127,31,7,3,3,2,7,0.0,2
+2021-01-31,off,false,true,재방문,tablet,미국,6,1,0,0,0,0,0,,
+2021-01-31,off,false,true,재방문,tablet,미국 외,8,0,0,0,0,0,0,,
