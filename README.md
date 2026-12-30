@@ -138,7 +138,7 @@ requirements.txt           dbt-core 1.12.8, dbt-bigquery 1.12.5 등 버전 고�
   2. `dbt init`으로 본인 GCP 프로젝트·데이터셋 연결 (또는 `~/.dbt/profiles.yml` 작성)
   3. `dbt` 폴더에서 `dbt build` → 마트 생성과 테스트 실행
   4. 분석 SQL 실행 (테이블 경로의 프로젝트 ID·데이터셋은 본인 것으로 변경)
-- 노트북: SQL 결과 숫자를 직접 입력해 사용
+     - 분석 SQL(sql/2x~4x)의 `p1.sessions`는 dbt `fct_sessions`와 행 단위로 같은 표. dbt로 실행한 경우 `p1.sessions`를 `<데이터셋>.fct_sessions`로 바꿔 실행
 
 ---
 
